@@ -3,7 +3,7 @@
 只合并源的元数据（packages 列表），插件文件仍指向原源地址，不下载、不执行插件代码。
 用法: python3 build_source.py [输出目录]
 """
-import json, re, sys, urllib.request, urllib.parse, hashlib
+import json, re, sys, urllib.request, urllib.parse, hashlib, base64
 from pathlib import Path
 
 # 用户提供的全部源（目录型地址自动补 repo.json 尝试）
@@ -37,6 +37,8 @@ SOURCES = [
  "https://romashkatea.github.io/jinsb-tweaks/repo.json",
  "https://raw.githubusercontent.com/Bighulu/jinsb-all-in-one/main/repo.json",
 ]
+
+RAW_BASE = "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main"
 
 WANTED = ["Drift","Fluidity","Notisland","GlassIsland","KillControl","Lunajin",
  "Tap to Lock","NetSpeed","Cylinder","ClipLog","Floating Dock","BatteryBuddy",
@@ -74,7 +76,15 @@ def absolutize(pkg, base_url):
 def main():
     out = Path(sys.argv[1] if len(sys.argv)>1 else ".")
     out.mkdir(parents=True, exist_ok=True)
-    report, best = [], {}
+    report, best, img_cand = [], {}, {}
+    # 上一版数据：某个上游源临时抓不到时，保留它独有的旧插件，避免大全被刷掉
+    prev_pkgs, prev_names = [], {}
+    try:
+        prev_pkgs = json.loads((out/"repo.json").read_text(encoding="utf-8")).get("packages", [])
+        for r in json.loads((out/"sources-report.json").read_text(encoding="utf-8")):
+            if r.get("name"): prev_names[r["source"]] = r["name"]
+    except Exception:
+        pass
     total_raw = 0
     for src in SOURCES:
         data, used, err = None, None, None
@@ -97,9 +107,14 @@ def main():
             if not isinstance(pkg, dict) or not pkg.get("id"):
                 continue
             p = absolutize(pkg, used)
-            # 去掉超大内嵌图标数据，避免合并源膨胀（jinsb 源上限 64MB）
-            if isinstance(p.get("iconData"), str) and len(p["iconData"]) > 20000:
-                del p["iconData"]
+            # 记录同 id 的显示图片候选：优先 icon 链接，其次体积小的 iconData
+            cand = None
+            if p.get("icon"):
+                cand = (0, {"icon": p["icon"]})
+            elif isinstance(p.get("iconData"), str) and p["iconData"]:
+                cand = (len(p["iconData"]), {"iconData": p["iconData"]})
+            if cand and (p["id"] not in img_cand or cand[0] < img_cand[p["id"]][0]):
+                img_cand[p["id"]] = cand
             p["_from"] = data.get("name") or used
             # 同 id 只留一份：相同删除、留最新版（版本号最高优先），同版本再优先中文版/字段更全
             score = (ver_key(p.get("version")),
@@ -110,8 +125,32 @@ def main():
             cur = best.get(p["id"])
             if cur is None or score > cur[0]:
                 best[p["id"]] = (score, p)
+    # 抓取失败的源：把上一版里来自该源、且本轮没抓到的插件保留下来
+    failed_names = {prev_names[r["source"]] for r in report if not r["ok"] and r["source"] in prev_names}
+    carried = 0
+    for p in prev_pkgs:
+        if p.get("id") in best:
+            continue
+        m = re.search(r"〔源：(.+?)〕\s*$", p.get("description") or "")
+        if m and m.group(1) in failed_names:
+            q = dict(p); q["_from"] = m.group(1)
+            q["description"] = re.sub(r"\s*〔源：.+?〕\s*$", "", q.get("description") or "")
+            best[q["id"]] = ((0,), q); carried += 1
+    if carried:
+        print(f"保留抓取失败源的旧插件 {carried} 个（源：{'、'.join(sorted(failed_names))}）")
     packages = []
     for _, p in best.values():
+        # 显示图片：本份没有、或 iconData 过大时，用同 id 其它源的图片补
+        cand = img_cand.get(p["id"])
+        big = isinstance(p.get("iconData"), str) and len(p["iconData"]) > 20000
+        if cand and (not (p.get("icon") or p.get("iconData")) or big):
+            p.pop("icon", None); p.pop("iconData", None); p.update(cand[1])
+        if isinstance(p.get("iconData"), str) and len(p["iconData"]) > 300000:
+            del p["iconData"]  # 超大内嵌图才删，避免合并源膨胀（上限 64MB）
+        if not (p.get("icon") or p.get("iconData")):
+            # 上游本身无图：用仓库里为它生成的图标，没有则用源图标占位，保证都有显示图片
+            local_icon = Path(__file__).parent / "icons" / f"{p['id']}.png"
+            p["icon"] = f"{RAW_BASE}/icons/{p['id']}.png" if local_icon.is_file() else f"{RAW_BASE}/icon.png"
         src_name = p.pop("_from")
         desc = (p.get("description") or "").strip()
         p["description"] = (desc + f" 〔源：{src_name}〕").strip()
@@ -124,9 +163,13 @@ def main():
         sys.exit(1)
     merged = {
         "name": "逆天魔自用",
+        "icon": "icon.png",
         "description": f"汇总 {sum(1 for r in report if r['ok'])}/{len(SOURCES)} 个源、去重后 {len(packages)} 个插件（原始共 {total_raw} 条）。插件文件仍从原源下载，保留原作者署名。同 id 只保留最新版（相同删除，同版本优先中文版）。",
         "packages": packages,
     }
+    src_icon = Path(__file__).parent / "icon.png"
+    if src_icon.is_file():
+        merged["iconData"] = base64.b64encode(src_icon.read_bytes()).decode()
     (out/"repo.json").write_text(json.dumps(merged, ensure_ascii=False, indent=1), encoding="utf-8")
     (out/"sources-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
     # 重点插件核对
