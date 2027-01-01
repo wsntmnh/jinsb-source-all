@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""jinsb 插件源大全：把多个 jinsb 源合并成一个 repo.json。
+"""逆天魔自用（jinsb插件源）：把多个 jinsb 源合并成一个 repo.json。
 只合并源的元数据（packages 列表），插件文件仍指向原源地址，不下载、不执行插件代码。
 用法: python3 build_source.py [输出目录]
 """
@@ -121,14 +121,14 @@ def main():
         print(f"中止更新：成功源 {ok_count}/{len(SOURCES)}，插件 {len(packages)}，保留旧 repo.json 不覆盖")
         sys.exit(1)
     merged = {
-        "name": "jinsb插件源大全",
+        "name": "逆天魔自用",
         "description": f"汇总 {sum(1 for r in report if r['ok'])}/{len(SOURCES)} 个源、去重后 {len(packages)} 个插件（原始共 {total_raw} 条）。插件文件仍从原源下载，保留原作者署名。同 id 只保留一份（优先中文版/新版本）。",
         "packages": packages,
     }
     (out/"repo.json").write_text(json.dumps(merged, ensure_ascii=False, indent=1), encoding="utf-8")
     (out/"sources-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
     # 重点插件核对
-    lines = [f"# jinsb插件源大全\n\n源 {sum(1 for r in report if r['ok'])}/{len(SOURCES)} 成功，原始 {total_raw} 条，去重后 {len(packages)} 个插件。\n",
+    lines = [f"# 逆天魔自用\n\n源 {sum(1 for r in report if r['ok'])}/{len(SOURCES)} 成功，原始 {total_raw} 条，去重后 {len(packages)} 个插件。\n",
              "## 重点插件核对\n"]
     for w in WANTED:
         hits = [p for p in packages if w.lower() in (p.get("name") or "").lower() or w.lower().replace(" ","") in (p.get("id") or "").lower().replace("-","").replace("_","")]
