@@ -1,4 +1,4 @@
-name: 自动更新插件源大全
+name: 自动更新逆天魔自用
 
 on:
   schedule:
@@ -31,6 +31,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "上游源无变化，不提交"
           else
-            git commit -m "自动同步更新插件源大全 $(date -u +%Y-%m-%dT%H:%MZ)"
+            git commit -m "自动同步更新逆天魔自用 $(date -u +%Y-%m-%dT%H:%MZ)"
             git push
           fi
