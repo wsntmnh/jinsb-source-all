@@ -35,6 +35,7 @@ SOURCES = [
  "https://licht.dev/jinsb/repo.json",
  "https://raw.githubusercontent.com/Strezzy/jinsb-tweaks/main/repo.json",
  "https://romashkatea.github.io/jinsb-tweaks/repo.json",
+ "https://raw.githubusercontent.com/Bighulu/jinsb-all-in-one/main/repo.json",
 ]
 
 WANTED = ["Drift","Fluidity","Notisland","GlassIsland","KillControl","Lunajin",
