@@ -187,5 +187,12 @@
   "ok": true,
   "name": "Romashka tweaks",
   "count": 1
+ },
+ {
+  "source": "https://raw.githubusercontent.com/Bighulu/jinsb-all-in-one/main/repo.json",
+  "used_url": "https://raw.githubusercontent.com/Bighulu/jinsb-all-in-one/main/repo.json",
+  "ok": true,
+  "name": "bighulu 自用插件",
+  "count": 7
  }
 ]

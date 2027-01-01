@@ -1,6 +1,6 @@
 {
  "name": "逆天魔自用",
- "description": "汇总 27/27 个源、去重后 513 个插件（原始共 1045 条）。插件文件仍从原源下载，保留原作者署名。同 id 只保留一份（优先中文版/新版本）。",
+ "description": "汇总 28/28 个源、去重后 513 个插件（原始共 1052 条）。插件文件仍从原源下载，保留原作者署名。同 id 只保留一份（优先中文版/新版本）。",
  "packages": [
   {
    "id": "com.leslie.duobarjs",
@@ -5479,17 +5479,6 @@
    "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.leguan.jinsb.edgemusic.png"
   },
   {
-   "id": "io.github.licht-jb.glassisland",
-   "name": "GlassIsland",
-   "version": "0.1.1",
-   "author": "Licht",
-   "description": "A black-to-glass background for expanded Dynamic Island controls. Experimental on iOS 27. The compact Island stays black. 〔源：Licht’s Tweaks〕",
-   "section": "Dynamic Island",
-   "file": "https://licht.dev/jinsb/packages/io.github.licht-jb.glassisland-0.1.1.json",
-   "sha256": "e948ba53f27df111fa1c6cbd47359d02b0430e78ab591bd137fe024631271e9e",
-   "icon": "https://licht.dev/jinsb/icons/io.github.licht-jb.glassisland.png"
-  },
-  {
    "id": "my.source.neteaselyrics",
    "name": "Nguồn lời NetEase\nNetEase Lyrics · 网易云歌词源",
    "version": "0.1.0",
@@ -5703,6 +5692,16 @@
    "file": "https://cdn.jsdelivr.net/gh/a2058668308-oss/jinsb-source@915fb3e4fd768be3f0d4c930bc5f3652763e87cb/packages/cn.metalhud.jinsb-1.0.json",
    "sha256": "e05c86650e7d0cca7f466b12d2b64a243f013a008b26fc6d640c3eebb80bb30f",
    "icon": "https://cdn.jsdelivr.net/gh/a2058668308-oss/jinsb-source@915fb3e4fd768be3f0d4c930bc5f3652763e87cb/icons/cn.metalhud.jinsb.png"
+  },
+  {
+   "id": "io.github.licht-jb.glassisland",
+   "name": "灵动岛玻璃背景（Licht 版） · GlassIsland",
+   "version": "0.1.1",
+   "author": "Licht",
+   "description": "展开的灵动岛控件背景由黑色渐变为玻璃效果。iOS 27 实验性功能，紧凑状态的灵动岛保持黑色。 〔源：bighulu 自用插件〕",
+   "section": "灵动岛",
+   "file": "https://raw.githubusercontent.com/Bighulu/jinsb-all-in-one/main/packages/io.github.licht-jb.glassisland-0.1.1.json",
+   "sha256": "050fe5ef58f5c3662ff09272626989eeeb5bc906b043058b27dc1f24fbab27bb"
   },
   {
    "id": "ch.xxtou.trollspeed.jinsb",
