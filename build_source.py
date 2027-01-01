@@ -101,11 +101,12 @@ def main():
             if isinstance(p.get("iconData"), str) and len(p["iconData"]) > 20000:
                 del p["iconData"]
             p["_from"] = data.get("name") or used
-            # 同 id 只留一份：优先中文简介，其次版本号高，其次字段更全
-            score = (1 if has_cjk(p.get("description")) or has_cjk(p.get("name")) else 0,
+            # 同 id 只留一份：相同删除、留最新版（版本号最高优先），同版本再优先中文版/字段更全
+            score = (ver_key(p.get("version")),
+                     1 if has_cjk(p.get("description")) or has_cjk(p.get("name")) else 0,
                      1 if "-zh" in str(p.get("version") or "") else 0,
                      0 if "\n" in (p.get("name") or "") else 1,
-                     ver_key(p.get("version")), len(p))
+                     len(p))
             cur = best.get(p["id"])
             if cur is None or score > cur[0]:
                 best[p["id"]] = (score, p)
@@ -123,7 +124,7 @@ def main():
         sys.exit(1)
     merged = {
         "name": "逆天魔自用",
-        "description": f"汇总 {sum(1 for r in report if r['ok'])}/{len(SOURCES)} 个源、去重后 {len(packages)} 个插件（原始共 {total_raw} 条）。插件文件仍从原源下载，保留原作者署名。同 id 只保留一份（优先中文版/新版本）。",
+        "description": f"汇总 {sum(1 for r in report if r['ok'])}/{len(SOURCES)} 个源、去重后 {len(packages)} 个插件（原始共 {total_raw} 条）。插件文件仍从原源下载，保留原作者署名。同 id 只保留最新版（相同删除，同版本优先中文版）。",
         "packages": packages,
     }
     (out/"repo.json").write_text(json.dumps(merged, ensure_ascii=False, indent=1), encoding="utf-8")
