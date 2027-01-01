@@ -1,0 +1,36 @@
+name: 自动更新插件源大全
+
+on:
+  schedule:
+    # 每小时检查一次（UTC 整点后17分，避开整点排队）
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-source
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 重新抓取全部源并合并
+        run: python3 build_source.py .
+      - name: 有变化才提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add repo.json 目录说明.md sources-report.json
+          if git diff --cached --quiet; then
+            echo "上游源无变化，不提交"
+          else
+            git commit -m "自动同步更新插件源大全 $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
