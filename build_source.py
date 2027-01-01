@@ -163,13 +163,12 @@ def main():
         sys.exit(1)
     merged = {
         "name": "逆天魔自用",
-        "icon": "icon.png",
+        "icon": f"{RAW_BASE}/icon.png",
         "description": f"汇总 {sum(1 for r in report if r['ok'])}/{len(SOURCES)} 个源、去重后 {len(packages)} 个插件（原始共 {total_raw} 条）。插件文件仍从原源下载，保留原作者署名。同 id 只保留最新版（相同删除，同版本优先中文版）。",
         "packages": packages,
     }
-    src_icon = Path(__file__).parent / "icon.png"
-    if src_icon.is_file():
-        merged["iconData"] = base64.b64encode(src_icon.read_bytes()).decode()
+    # 源图标只用 icon 链接（与能正常显示的源一致）；不要加顶层 iconData：
+    # jinsb 优先解 iconData 且失败不回退 icon 链接，实测源图标不显示。
     (out/"repo.json").write_text(json.dumps(merged, ensure_ascii=False, indent=1), encoding="utf-8")
     (out/"sources-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
     # 重点插件核对
