@@ -115,6 +115,11 @@ def main():
         p["description"] = (desc + f" 〔源：{src_name}〕").strip()
         packages.append(p)
     packages.sort(key=lambda p: ((p.get("section") or "其它"), (p.get("name") or "").lower()))
+    # 防坏保护：太多源临时抓不到时不覆盖旧 repo.json，避免大全被刷少
+    ok_count = sum(1 for r in report if r["ok"])
+    if ok_count < 20 or len(packages) < 300:
+        print(f"中止更新：成功源 {ok_count}/{len(SOURCES)}，插件 {len(packages)}，保留旧 repo.json 不覆盖")
+        sys.exit(1)
     merged = {
         "name": "jinsb插件源大全",
         "description": f"汇总 {sum(1 for r in report if r['ok'])}/{len(SOURCES)} 个源、去重后 {len(packages)} 个插件（原始共 {total_raw} 条）。插件文件仍从原源下载，保留原作者署名。同 id 只保留一份（优先中文版/新版本）。",
