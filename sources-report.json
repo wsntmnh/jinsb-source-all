@@ -320,5 +320,12 @@
   "ok": true,
   "name": "冷冷",
   "count": 7
+ },
+ {
+  "source": "https://raw.githubusercontent.com/railmila/jinsb-floatwindow-hitbox/main/repo.json",
+  "used_url": "https://raw.githubusercontent.com/railmila/jinsb-floatwindow-hitbox/main/repo.json",
+  "ok": true,
+  "name": "Floating Window Pro (Hitbox Mod)",
+  "count": 1
  }
 ]
