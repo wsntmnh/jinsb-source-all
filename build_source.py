@@ -59,6 +59,8 @@ SOURCES = [
  "https://jinsb-plugins.leguandev.com/repo.json",
  # 2027-01-02 Ws要求添加：冷冷源（冷冷分屏等7个）
  "https://lengleng-split-7s3k.thoughtfulapex13.chatgpt.site/repo.json",
+ # 2027-01-02 悬浮窗专业版原作者源：2.9.6（007over汉化版停在2.9.5-zh1，插件内检查更新提示）
+ "https://raw.githubusercontent.com/railmila/jinsb-floatwindow-hitbox/main/repo.json",
 ]
 
 RAW_BASE = "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main"
