@@ -25,7 +25,7 @@
   "used_url": "https://repo.rin.pink/jinsb/repo.json",
   "ok": true,
   "name": "repo.rin.pink",
-  "count": 1
+  "count": 2
  },
  {
   "source": "https://jqjunqi.github.io/jinsb-source/",
@@ -121,7 +121,7 @@
   "used_url": "https://raw.githubusercontent.com/007over/jinsb-zh/main/repo.json",
   "ok": true,
   "name": "007over汉化合集",
-  "count": 1570
+  "count": 1589
  },
  {
   "source": "https://raw.githubusercontent.com/daokethinh-tech/jinsb-thinh/main/repo.json",
@@ -198,7 +198,7 @@
   "used_url": "https://raw.githubusercontent.com/slashgohu/jinsb-tweaks/main/repo.json",
   "ok": true,
   "name": "gohu’s tweaks",
-  "count": 2
+  "count": 3
  },
  {
   "source": "https://urzex-cool.github.io/AniTime-Source/repo.json",
