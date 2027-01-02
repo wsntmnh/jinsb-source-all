@@ -39,7 +39,7 @@
   "used_url": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
   "ok": true,
   "name": "ZYN",
-  "count": 4
+  "count": 5
  },
  {
   "source": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json",
@@ -123,7 +123,7 @@
   "used_url": "https://raw.githubusercontent.com/007over/jinsb-zh/main/repo.json",
   "ok": true,
   "name": "007over汉化合集",
-  "count": 566
+  "count": 572
  },
  {
   "source": "https://raw.githubusercontent.com/daokethinh-tech/jinsb-thinh/main/repo.json",
@@ -193,7 +193,7 @@
   "used_url": "https://raw.githubusercontent.com/Bighulu/jinsb-all-in-one/main/repo.json",
   "ok": true,
   "name": "bighulu 自用插件",
-  "count": 9
+  "count": 7
  },
  {
   "source": "https://raw.githubusercontent.com/slashgohu/jinsb-tweaks/main/repo.json",
@@ -242,14 +242,14 @@
   "used_url": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/repo.json",
   "ok": true,
   "name": "阿杰的源",
-  "count": 59
+  "count": 60
  },
  {
   "source": "https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main/repo.json",
   "used_url": "https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main/repo.json",
   "ok": true,
   "name": "BS Tweaks",
-  "count": 8
+  "count": 9
  },
  {
   "source": "https://raw.githubusercontent.com/butterflycrusader/jinsb-video-wallpaper/main/public/repo.json",
@@ -306,5 +306,12 @@
   "ok": true,
   "name": "Q",
   "count": 9
+ },
+ {
+  "source": "https://jinsb-plugins.leguandev.com/repo.json",
+  "used_url": "https://jinsb-plugins.leguandev.com/repo.json",
+  "ok": true,
+  "name": "樂樂觀 实用源",
+  "count": 3
  }
 ]
