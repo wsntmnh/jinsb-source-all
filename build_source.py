@@ -187,6 +187,29 @@ def main():
             best[q["id"]] = ((0,), q); all_cand.setdefault(q["id"], []).append(((0,), q)); carried += 1
     if carried:
         print(f"保留抓取失败源的旧插件 {carried} 个（源：{'、'.join(sorted(failed_names))}）")
+    # 本地汉化包（packages-local/*.json）：上游新版未汉化时我们自己汉化放源里，
+    # 如悬浮窗专业版 2.9.6-zh1。同 id 按版本号竞争：本地汉化版胜过同版英文版，
+    # 上游出更新版本（2.9.7）或更高汉化修订（-zh2）时自动让位，不会挡住更新。
+    local_dir = Path(__file__).parent / "packages-local"
+    for lf in sorted(local_dir.glob("*.json")) if local_dir.is_dir() else []:
+        try:
+            lp = json.loads(lf.read_text(encoding="utf-8"))
+        except Exception as e:
+            print(f"本地汉化包读取失败 {lf.name} :: {e}"); continue
+        if not lp.get("id"):
+            continue
+        entry = {k: lp[k] for k in ("id","name","version","author","description","section") if k in lp}
+        entry["file"] = f"{RAW_BASE}/packages-local/{lf.name}"
+        entry["sha256"] = hashlib.sha256(lf.read_bytes()).hexdigest()
+        if lp.get("iconData"):
+            entry["iconData"] = lp["iconData"]
+        entry["_from"] = "逆天魔自用汉化"
+        score = (ver_key(entry.get("version")), 1, 1, 1, 999, 1)
+        all_cand.setdefault(entry["id"], []).append((score, entry))
+        cur = best.get(entry["id"])
+        if cur is None or score > cur[0]:
+            best[entry["id"]] = (score, entry)
+        print(f"本地汉化包 {entry.get('name')} {entry.get('version')} {lf.name}")
     # 下载链接校验：首选版 file 404/410 时换同id其它源可用版；全坏则剔除该插件，
     # 避免 jinsb 里点获取报404（2027-01-02 islandVolume 等57个007over新条目）。
     # 内嵌 script 型无 file，视为可用。403/超时不判死（可能是限流），保留首选。
@@ -239,7 +262,7 @@ def main():
     merged = {
         "name": "逆天魔自用",
         "icon": f"{RAW_BASE}/icon.png",
-        "description": f"汇总 {sum(1 for r in report if r['ok'])}/{len(SOURCES)} 个源、去重后 {len(packages)} 个插件（原始共 {total_raw} 条）。插件文件仍从原源下载，保留原作者署名。同 id 只保留最新版（相同删除，同版本优先中文版）。",
+        "description": f"汇总 {sum(1 for r in report if r['ok'])}/{len(SOURCES)} 个源、去重后 {len(packages)} 个插件（原始共 {total_raw} 条）。插件文件仍从原源下载（本地汉化包除外），保留原作者署名。同 id 只保留最新版（相同删除，同版本优先中文版）。",
         "packages": packages,
     }
     # 源图标只用 icon 链接（与能正常显示的源一致）；不要加顶层 iconData：
