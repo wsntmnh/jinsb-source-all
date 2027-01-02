@@ -189,7 +189,7 @@ def main():
         print(f"保留抓取失败源的旧插件 {carried} 个（源：{'、'.join(sorted(failed_names))}）")
     # 本地汉化包（packages-local/*.json）：上游新版未汉化时我们自己汉化放源里。
     # 同 id 按版本号竞争：本地汉化版胜过同版英文版，上游出更新版本时自动让位。
-    # 注意：悬浮窗专业版 Ws 2027-01-02 要求不汉化、恢复英文原版，勿再给它加本地包。
+    # 悬浮窗专业版 3.0.0：Ws 2027-01-02 要求只汉化不改功能，本地包 3.0.0-zh1（上游出更高版自动让位）。
     local_dir = Path(__file__).parent / "packages-local"
     for lf in sorted(local_dir.glob("*.json")) if local_dir.is_dir() else []:
         try:
