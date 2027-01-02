@@ -78,8 +78,10 @@
  },
  {
   "source": "https://muse.ai/files/1399552463252340/2129965544364752/v42pqd8stulr2uy2ry2fhedg/repo.json",
-  "ok": false,
-  "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  "used_url": "https://muse.ai/files/1399552463252340/2129965544364752/v42pqd8stulr2uy2ry2fhedg/repo.json",
+  "ok": true,
+  "name": "二货的插件源",
+  "count": 1
  },
  {
   "source": "https://8dcool.github.io/jinsb/",
