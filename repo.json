@@ -1,7 +1,7 @@
 {
  "name": "逆天魔自用",
  "icon": "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main/icon.png",
- "description": "汇总 46/47 个源、去重后 1340 个插件（原始共 1638 条）。插件文件仍从原源下载（本地汉化包除外），保留原作者署名。同 id 只保留最新版（相同删除，同版本优先中文版）。",
+ "description": "汇总 46/47 个源、去重后 1345 个插件（原始共 1642 条）。插件文件仍从原源下载（本地汉化包除外），保留原作者署名。同 id 只保留最新版（相同删除，同版本优先中文版）。",
  "packages": [
   {
    "id": "com.custom.sbsize",
@@ -745,12 +745,12 @@
   {
    "id": "com.mrmohsen.airpodsbar",
    "name": "状态栏 AirPods 电量 · AirPodsBar",
-   "version": "0.1.3-zh1",
+   "version": "0.1.4-zh1",
    "author": "Mr Mohsen · 007over汉化",
-   "description": "状态栏显示白色 AirPods 形图标与耳机电量百分比，仅蓝牙耳机连接时显示，蓝牙关闭/断开时隐藏（「始终显示」仅供预览）；显示期间隐藏系统蓝牙/耳机图标。仅状态栏机型（only: bar），独立插件、非 DuoBar 的一部分。\n⚠️实验性：作者在 iOS 27.2.1 / iPhone SE 2020 上实验；读不到电量时显示 --%。\n同类：与状态栏 AirPods 电量 PodsHUD 功能重叠，二选一，勿同时启用。\n关键词：AirPods 电量 状态栏 AirPodsBar 耳机 〔源：007over汉化合集〕",
+   "description": "状态栏显示白色 AirPods 形图标与耳机电量百分比，仅蓝牙耳机连接时显示，蓝牙关闭/断开时隐藏（「始终显示」仅供预览）；显示期间隐藏系统蓝牙/耳机图标。仅状态栏机型（only: bar），独立插件、非 DuoBar 的一部分。\n⚠️实验性：作者在 iOS 27.2.1 / iPhone SE 2020 上实验；读不到电量时显示 --%。\n同类：与状态栏 AirPods 电量 PodsHUD 功能重叠，二选一，勿同时启用。\n更新：0.1.4 稳定性版，针对 jinsb respring 排查：layoutSubviews 挂钩合并延迟（不在布局内同步遍历/改树）、800ms 节流+防重入，移除内省探测、只用已知 getter，刷新放宽（周期 15s、诊断日志默认关），图标/百分比/外观不变。\n关键词：AirPods 电量 状态栏 AirPodsBar 耳机 〔源：007over汉化合集〕",
    "section": "01 状态栏与灵动岛",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.mrmohsen.airpodsbar-0.1.3-zh1.json?v=73e80362",
-   "sha256": "73e8036224ff652ddf8726bdea6c5b5a705efed56725a9b31c9b879ccd418cbb",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.mrmohsen.airpodsbar-0.1.4-zh1.json?v=b1f76b70",
+   "sha256": "b1f76b700072266efc8c2e8f9a2fe843639752f4d416549d857564aa7f1c8f42",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.mrmohsen.airpodsbar.png",
    "only": "bar"
   },
@@ -801,12 +801,12 @@
   {
    "id": "com.manboy.jinsb.duosignalhud",
    "name": "状态栏双卡信号 · 右上角双卡信号 · DuoSignalHUD",
-   "version": "1.3.2",
+   "version": "1.4.0",
    "author": "manboy",
-   "description": "iPhone Duo 风格的右上角圆形状态簇：圆环连 Wi-Fi 时显示 Wi-Fi 信号（按强度变色），否则显示 5G/4G 等网络模式；圆环下方是双卡两行信号，电量按电量变色。仅状态栏机型（only: bar）。\n同类「状态栏胶囊/DuoBar」多选一，勿同时启用\n更新：1.3.2 内容恢复 1.2.0，移除「5G 弱时自动切 4G」相关三项设置。\n关键词：双卡信号 状态栏 DuoSignalHUD 〔源：007over汉化合集〕",
+   "description": "iPhone Duo 风格右上角圆形状态簇：顶部开口圆环里电量数字嵌在缺口，环内连 Wi-Fi 显示 Wi-Fi 信号（按强度变色）、否则显示 5G/4G 等网络模式；环下双卡两排信号点，电量按电量变色。仅状态栏机型（only: bar）。\n同类：「状态栏胶囊/DuoBar」多选一，勿同时启用。\n更新：1.4.0 自动切网已拆为独立插件「5G/4G 自动切换」（com.manboy.jinsb.autoratswitch），本插件只做双卡信号显示。\n关键词：双卡信号 状态栏 电量环 DuoSignalHUD 〔源：007over汉化合集〕",
    "section": "01 状态栏与灵动岛",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.manboy.jinsb.duosignalhud-1.3.2.json?v=d48242e2",
-   "sha256": "d48242e262431a6b180706b72b3a4c3cc934660f208d82fce871c1d97c7aecf3",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.manboy.jinsb.duosignalhud-1.4.0.json?v=41cf4e67",
+   "sha256": "41cf4e677efc91ddef23b3dc6763ebee6dc08877b4281af0af8882f4c831837d",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.manboy.jinsb.duosignalhud.png",
    "only": "bar"
   },
@@ -853,6 +853,17 @@
    "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.diditweaks.statusbardate-1.0-zh1.json?v=850a6897",
    "sha256": "850a68973322f4d7cf748a061ab81eb0a3454a55f95c7b2aa8dd49a5454eb08f",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.diditweaks.statusbardate.png"
+  },
+  {
+   "id": "com.muxi.jinsb.secondplus",
+   "name": "状态栏时钟 · MUXI 日期农历网速",
+   "version": "1.0",
+   "author": "MUXI（基于 charlesqin7 的 2nd Plus / 007over 汉化修改）",
+   "description": "在状态栏时钟下方显示日期，支持中文星期和农历；可选直接显示上传/下载网速（自行读取系统网卡计数，无需开启内置 NetHUD），第三行可只显示上传、只显示下载、两者或都不显示，并可显示 GlobalRefresh-PiP 的 120Hz 隐藏状态标记；支持调左右、上下位置。\n同类「状态栏时钟日期」勿同时启用多个（与 2nd Plus 二选一）\n关键词：状态栏 日期 农历 网速 时钟 120Hz 〔源：007over汉化合集〕",
+   "section": "01 状态栏与灵动岛",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.muxi.jinsb.secondplus-1.0.json?v=61f00e11",
+   "sha256": "61f00e112726f328f5634950e81048a20d892e6e6b6e8952d98e310bcd145005",
+   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.muxi.jinsb.secondplus.png"
   },
   {
    "id": "io.github.mattisklein.seconds.bar",
@@ -977,6 +988,17 @@
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.you.statustint.png"
   },
   {
+   "id": "com.simplestatusbar.pixel",
+   "name": "状态栏样式 · Pixel 极简 · SimpleStatusBar",
+   "version": "1.0.0-zh1",
+   "author": "SimpleStatusBar · 007over汉化",
+   "description": "Google Pixel 极简风状态栏（适配 iOS 27）：粗体时间、VPN 钥匙前缀、实心扇形 Wi-Fi/5G、Pixel 三角蜂窝信号、竖排电池与电量百分比，支持深浅色背景自适应与充电绿色提示。\n同类「状态栏样式」勿同时启用多个\n关键词：Pixel 状态栏 极简 信号 电池 statusbar 〔源：007over汉化合集〕",
+   "section": "01 状态栏与灵动岛",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.simplestatusbar.pixel-1.0.0-zh1.json?v=a5778d39",
+   "sha256": "a5778d392374e1384fee292b8762ee43a228543245d94887c63535391f8d215c",
+   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.simplestatusbar.pixel.png"
+  },
+  {
    "id": "com.diditweaks.batterypercent",
    "name": "状态栏电量百分比 · BatteryPercent",
    "version": "1.0-zh1",
@@ -1022,6 +1044,17 @@
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.secondsclock.png"
   },
   {
+   "id": "com.netzen.nethud",
+   "name": "状态栏网速 · Net Zen",
+   "version": "1.1.2-zh1",
+   "author": "Arsh Nijjar · 007over汉化",
+   "description": "TrollSpeed 风格的状态栏网速 HUD，显示上传/下载速度并同步流量用量数据，可调对齐、偏移、字号、刷新间隔与胶囊样式。\n⚠️注意：会读取系统流量数据库（DataUsage）并写入用量文件用于同步；实验性移植版\n同类「状态栏网速」勿同时启用多个\n关键词：网速 nethud TrollSpeed 流量 状态栏 〔源：007over汉化合集〕",
+   "section": "01 状态栏与灵动岛",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.netzen.nethud-1.1.2-zh1.json?v=eba4794c",
+   "sha256": "eba4794c89554f641a7c09d0145482a0b9a8c39384992389aa70271eb5b495dc",
+   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.netzen.nethud.png"
+  },
+  {
    "id": "ch.xxtou.trollspeed.jinsb",
    "name": "状态栏网速 · TrollSpeed",
    "version": "1.0.1-zh1",
@@ -1049,7 +1082,7 @@
    "name": "状态栏胶囊 · Duo状态栏（冷冷版·原版）",
    "version": "1.0.4-zh1",
    "author": "冷冷",
-   "description": "调整双卡信号、紧凑布局、灵动岛跟随与网络制式识别。请勿同时开启其他 DuoBar。 本版将内嵌状态栏素材降至 102px（34pt 显示的 @3x 分辨率）并量化精简，脚本体积已降至 192KB 驻留上限内，可驻留运行（超限原版不会被系统杀，但无法驻留、关闭 jinsb 即停止），功能与原版一致。\n原版：脚本超 192KB 不驻留，划后台可继续运行但效率低一点、关闭 jinsb 即停止；画质为原样。与精简版二选一，勿同时启用。\n关键词：Duo 状态栏 Duo状态栏 〔源：007over汉化合集〕",
+   "description": "调整双卡信号、紧凑布局、灵动岛跟随与网络制式识别。请勿同时开启其他 DuoBar。 本版将内嵌状态栏素材降至 102px（34pt 显示的 @3x 分辨率）并量化精简，脚本体积已降至 192KB 驻留上限内，可驻留运行（超限原版不会被系统杀，但无法驻留、关闭 jinsb 即停止），功能与原版一致。\n原版：脚本超 192KB 不驻留，划后台可继续运行但效率低一点、关闭 jinsb 即停止；画质为原样。精简版在007over统一测试源/精品源，与精简版二选一，勿同时启用。\n关键词：Duo 状态栏 Duo状态栏 〔源：007over汉化合集〕",
    "section": "01 状态栏与灵动岛",
    "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.lengleng.duostatus.orig-1.0.4-zh1.json?v=beba3b02",
    "sha256": "beba3b02a8d13c4479a34761e170bb968743d1123c6b4fd2c6d00e03e73f6ffc",
@@ -1150,12 +1183,12 @@
   {
    "id": "local.statusnotifier",
    "name": "状态栏通知图标 · StatusNotifier",
-   "version": "1.0-zh1",
+   "version": "1.1-zh1",
    "author": "liquid-me · 007over汉化",
-   "description": "状态栏显示有通知或角标的 App 小图标（最新在前），App 内也显示；可调位置（时钟旁/时钟下方/信号与电量下方）、大小、间距、最多数量、偏移、不透明度与 App 名单（按名称或 Bundle ID，逗号分隔）。作者为 iOS 27 自研，思路源自 OpenNotifier（n00neimp0rtant、tateu）。\n⚠️注意：App 内全屏/横屏隐藏状态栏时图标随之消失；锁屏与通知中心不显示（那里本身就是通知列表）。时钟旁空间有限，时钟下方/信号电量下方可放更多图标（大小建议 10–11）。\n同类：与锁屏通知图标栏 StackBar 位置不同；状态栏空间有限，勿与多个状态栏插件叠加。\n关键词：状态栏 通知图标 角标 StatusNotifier 〔源：007over汉化合集〕",
+   "description": "状态栏显示有通知或角标的 App 小图标（最新在前），主屏幕、App 内与锁屏均可显示；可调位置（时钟旁/时钟下方/信号与电量下方，锁屏另有位置）、大小、间距、最多数量、偏移、不透明度与 App 名单（按名称或 Bundle ID，逗号分隔）。作者为 iOS 27 自研，思路源自 OpenNotifier（n00neimp0rtant、tateu）。\n⚠️注意：App 内全屏/横屏隐藏状态栏时图标随之消失；锁屏默认不显示运营商名称、图标占其位置（可在设置打开名称）；时钟旁空间有限，时钟下方/信号电量下方可放更多图标（大小建议 10–11）。\n同类：与锁屏通知图标栏 StackBar 位置不同；状态栏空间有限，勿与多个状态栏插件叠加。\n更新：1.1 新增锁屏显示（可调锁屏位置与运营商名称显隐）与诊断日志开关。\n关键词：状态栏 通知图标 角标 StatusNotifier 锁屏 〔源：007over汉化合集〕",
    "section": "01 状态栏与灵动岛",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/local.statusnotifier-1.0-zh1.json?v=80f2f94c",
-   "sha256": "80f2f94c301ef46148f9010d6f620d27b6867d9a12603223ad97fe61f4e38fb5",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/local.statusnotifier-1.1-zh1.json?v=a2848611",
+   "sha256": "a2848611fb455989b5729b75d7b8286200a0a2a7ecd9d26467d5e61e0163f623",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/local.statusnotifier.png"
   },
   {
@@ -1304,12 +1337,12 @@
   {
    "id": "io.github.strezzy.voltcapsule.duo",
    "name": "状态栏鱼缸胶囊 · Volt Capsule Duo",
-   "version": "0.1.13-duo2",
+   "version": "0.1.13-duo3",
    "author": "Strezzy (Duo 适配版)",
-   "description": "把电量、Wi-Fi 与蜂窝信号合进玻璃鱼缸胶囊（默认水族箱·锦鲤花园）：Duo 上自动替换时钟下方原生电池圆环并保留时钟/铃铛/NetHUD 网速，支持外屏/内屏切换、水面倾斜感应与 8 种主题；普通 iPhone 走标准状态栏（bar）模式同样可用。\n⚠️注意：脚本约 205KB，超过 192KB 驻留上限，可能不常驻；倾斜感应在本机处理动作数据。\n同类：与已收录 Volt Capsule（io.github.strezzy.voltcapsule）及状态栏胶囊类同类，勿同时启用。\n关键词：状态栏 胶囊 鱼缸 电量 Duo Volt 〔源：007over汉化合集〕",
+   "description": "把电量、Wi-Fi 与蜂窝信号合进玻璃鱼缸胶囊（默认水族箱·锦鲤花园）：Duo 上自动替换时钟下方原生电池圆环并保留时钟/铃铛/NetHUD 网速，支持外屏/内屏切换、水面倾斜感应与 8 种主题；普通 iPhone 走标准状态栏（bar）模式同样可用。\n⚠️注意：脚本约 206KB，超过 192KB 驻留上限，可能不常驻；倾斜感应在本机处理动作数据。\n同类：与已收录 Volt Capsule（io.github.strezzy.voltcapsule）及状态栏胶囊类同类，勿同时启用。\n更新：升至 0.1.13-duo3（上游未公布逐版内容，设置项不变）。\n关键词：状态栏 胶囊 鱼缸 电量 Duo Volt 〔源：007over汉化合集〕",
    "section": "01 状态栏与灵动岛",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/io.github.strezzy.voltcapsule.duo-0.1.13-duo2.json?v=80e4f987",
-   "sha256": "80e4f98740362ed5f22a5172dcb1a59d1aec9a1ba140024d1fc66c1f29a4978e",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/io.github.strezzy.voltcapsule.duo-0.1.13-duo3.json?v=030804fc",
+   "sha256": "030804fc40e692f8d8cfb5c439aa628d372caea5118ab15dd15c6874bc4e19f1",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/io.github.strezzy.voltcapsule.duo.png"
   },
   {
@@ -1914,21 +1947,10 @@
    "name": "密码键盘主题 · 原版 · Theme phím passcode",
    "version": "1.4-zh1",
    "author": "Tiến · 007over汉化",
-   "description": "独立的密码键盘主题，与锁屏特效分离：雪/春节图片按键与预设配色，也可粘贴 JSON 手动导入主题。开启本插件才运行，关闭按键恢复原样。\n⚠️原版：脚本约 278k，超 192KB 驻留上限，不能驻留（关闭 jinsb 即停止），画质原样；与精简版二选一，勿同时启用。不触碰密码与紧急呼叫\n更新：1.4 新增雪与春节两套图片按键主题，恢复手动导入主题 JSON 输入框；脚本约 278k 超 192KB 驻留上限，分原版与精简版并列。\n关键词：密码键盘 主题 锁屏 tiendz2k 雪 春节 〔源：007over汉化合集〕",
+   "description": "独立的密码键盘主题，与锁屏特效分离：雪/春节图片按键与预设配色，也可粘贴 JSON 手动导入主题。开启本插件才运行，关闭按键恢复原样。\n⚠️原版：脚本约 278k，超 192KB 驻留上限，不能驻留（关闭 jinsb 即停止），画质原样；精简版在007over统一测试源/精品源，与精简版二选一，勿同时启用。不触碰密码与紧急呼叫\n更新：1.4 新增雪与春节两套图片按键主题，恢复手动导入主题 JSON 输入框；脚本约 278k 超 192KB 驻留上限，原版在整合源、精简版在007over统一测试源/精品源。\n关键词：密码键盘 主题 锁屏 tiendz2k 雪 春节 〔源：007over汉化合集〕",
    "section": "02 锁屏与通知",
    "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.tiendz2k.passcodetheme.orig-1.4-zh1.json?v=9696aa1f",
    "sha256": "9696aa1f45c3d54e7d40078008529df2ffdf134c6dacdb4f94cf6e7c4afaa254",
-   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.tiendz2k.passcodetheme.png"
-  },
-  {
-   "id": "com.tiendz2k.passcodetheme",
-   "name": "密码键盘主题 · 精简版 · Theme phím passcode",
-   "version": "1.4-zh1",
-   "author": "Tiến · 007over汉化",
-   "description": "独立的密码键盘主题，与锁屏特效分离：雪/春节图片按键与预设配色，也可粘贴 JSON 手动导入主题。开启本插件才运行，关闭按键恢复原样。\n⚠️精简版：春节按键图缩至 180px 并量化压缩，脚本约 150k，192KB 内可驻留，功能与原版一致；与原版二选一，勿同时启用。不触碰密码与紧急呼叫\n更新：1.4 新增雪与春节两套图片按键主题，恢复手动导入主题 JSON 输入框；脚本约 278k 超 192KB 驻留上限，分原版与精简版并列。\n关键词：密码键盘 主题 锁屏 tiendz2k 雪 春节 〔源：007over汉化合集〕",
-   "section": "02 锁屏与通知",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.tiendz2k.passcodetheme-1.4-zh1.json?v=961a99df",
-   "sha256": "961a99df72358a56fd266f3885853a75bc7f04515d40f73b22894721476b0bc8",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.tiendz2k.passcodetheme.png"
   },
   {
@@ -2399,12 +2421,12 @@
   {
    "id": "com.yves.nextup3.jinsb",
    "name": "锁屏下一首 · NextUp 3",
-   "version": "0.2.0-zh1",
+   "version": "0.4.0-zh1",
    "author": "Yves (Yves000), adapted for jinsb · 007over汉化",
-   "description": "锁屏播放器下方显示下一首曲目（「接下来播放」）。移植自 Yves 的 NextUp 3（GPL-3.0，保留署名），由 xqf 适配到 jinsb。\n⚠️注意：需在 jinsb 打开「Stay without jinsb」。音乐与播客以外的 App 只有向 iOS 报告播放队列时才会显示下一首。\n同类：与锁屏歌词、锁屏正在播放类同占锁屏播放器区域，勿叠加。\n关键词：锁屏 下一首 NextUp 音乐 播客 〔源：007over汉化合集〕",
+   "description": "锁屏播放器下方显示下一首曲目（「接下来播放」），播放器长不高时改悬在其上方（自带底板）。移植自 Yves 的 NextUp 3（GPL-3.0，保留署名），由 xqf 适配到 jinsb。\n⚠️注意：需在 jinsb 打开「Stay without jinsb」。音乐与播客以外的 App 只有向 iOS 报告播放队列时才会显示下一首。\n同类：与锁屏歌词、锁屏正在播放类同占锁屏播放器区域，勿叠加。\n更新：0.4.0 锁屏播放器定位重做（先请播放器长高、放不下则悬于其上方），新增「显示测试行」开关。\n关键词：锁屏 下一首 NextUp 音乐 播客 〔源：007over汉化合集〕",
    "section": "02 锁屏与通知",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.yves.nextup3.jinsb-0.2.0-zh1.json?v=46575f02",
-   "sha256": "46575f02b3fe24077be89099819243080a2ff5dd62748e494aa2c574a65fd0bd",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.yves.nextup3.jinsb-0.4.0-zh1.json?v=c052c289",
+   "sha256": "c052c2890391f3ad18fbae6b59b190863e7bbb585d502e850c52eb8416d49afb",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.yves.nextup3.jinsb.png"
   },
   {
@@ -2985,21 +3007,10 @@
    "name": "锁屏粒子特效 · 原版 · Hiệu ứng màn hình khoá",
    "version": "3.7-zh1",
    "author": "Tiến · 007over汉化",
-   "description": "锁屏粒子特效（落雪/气泡/流星/星雨/落叶/花瓣/萤火虫），密码输入背景保持原样；可另开导入的密码键盘主题，默认关。\n⚠️原版：脚本约 263k，超 192KB 驻留上限，不能驻留（关闭 jinsb 即停止），画质原样；与精简版二选一，勿同时启用。不触碰密码与紧急呼叫\n同类「锁屏飘雪/特效」勿同时启用多个\n更新：3.7 粒子层创建改为对象返回值传递（内部重构），特效与设置不变；脚本仍超 192KB，分原版与精简版并列。\n关键词：特效 锁屏 飘雪 粒子 tiendz2k 〔源：007over汉化合集〕",
+   "description": "锁屏粒子特效（落雪/气泡/流星/星雨/落叶/花瓣/萤火虫），密码输入背景保持原样；可另开导入的密码键盘主题，默认关。\n⚠️原版：脚本约 263k，超 192KB 驻留上限，不能驻留（关闭 jinsb 即停止），画质原样；精简版在007over统一测试源/精品源，与精简版二选一，勿同时启用。不触碰密码与紧急呼叫\n同类「锁屏飘雪/特效」勿同时启用多个\n更新：3.7 粒子层创建改为对象返回值传递（内部重构），特效与设置不变；脚本仍超 192KB，原版在整合源、精简版在007over统一测试源/精品源。\n关键词：特效 锁屏 飘雪 粒子 tiendz2k 〔源：007over汉化合集〕",
    "section": "02 锁屏与通知",
    "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.tiendz2k.passcode.orig-3.7-zh1.json?v=e1ac4d87",
    "sha256": "e1ac4d87493157b02f88bef8666a535ca4ddf8e9352e2a3f54ca4b7b694c9d61",
-   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.tiendz2k.passcode.png"
-  },
-  {
-   "id": "com.tiendz2k.passcode",
-   "name": "锁屏粒子特效 · 精简版 · Hiệu ứng màn hình khoá",
-   "version": "3.7-zh1",
-   "author": "Tiến · 007over汉化",
-   "description": "锁屏粒子特效（落雪/气泡/流星/星雨/落叶/花瓣/萤火虫），密码输入背景保持原样；可另开导入的密码键盘主题，默认关。\n⚠️精简版：三张雪花精灵图量化压缩（尺寸不变），脚本约 169k，192KB 内可驻留，功能与原版一致；与原版二选一，勿同时启用。不触碰密码与紧急呼叫\n同类「锁屏飘雪/特效」勿同时启用多个\n更新：3.7 粒子层创建改为对象返回值传递（内部重构），特效与设置不变；脚本仍超 192KB，分原版与精简版并列。\n关键词：特效 锁屏 飘雪 粒子 tiendz2k 〔源：007over汉化合集〕",
-   "section": "02 锁屏与通知",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.tiendz2k.passcode-3.7-zh1.json?v=289b9d05",
-   "sha256": "289b9d05dba59593447f3a2895ff2d1496e5bc5de31612d37ff314649707db88",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.tiendz2k.passcode.png"
   },
   {
@@ -4263,22 +4274,11 @@
    "name": "图标玻璃遮罩 · ThemesPlus（原版）",
    "version": "1.0.3-zh1",
    "author": "i0czf · 007over汉化",
-   "description": "为图标叠加“全透立体遮罩”的玻璃特效层，并在图标下方加透明贴边阴影（默认 35% / 2pt）。叠加图与 10 档阴影已内嵌，无需把主题文件夹放入 jinsb/Themes；可在设置中开关玻璃叠层/图标阴影，并调节阴影不透明度与模糊。 本版将内嵌图片重编码精简（原尺寸不变，叠加图无损、阴影 alpha 近无损），脚本体积已降至 192KB 驻留上限内，可驻留运行（超限原版不会被系统杀，但无法驻留、关闭 jinsb 即停止），功能与原版一致。\n原版：脚本超 192KB 不驻留，划后台可继续运行但效率低一点、关闭 jinsb 即停止；画质为原样。与精简版二选一，勿同时启用。\n关键词：全透立体遮罩增强 全透立体遮罩增强 〔源：007over汉化合集〕",
+   "description": "为图标叠加“全透立体遮罩”的玻璃特效层，并在图标下方加透明贴边阴影（默认 35% / 2pt）。叠加图与 10 档阴影已内嵌，无需把主题文件夹放入 jinsb/Themes；可在设置中开关玻璃叠层/图标阴影，并调节阴影不透明度与模糊。 本版将内嵌图片重编码精简（原尺寸不变，叠加图无损、阴影 alpha 近无损），脚本体积已降至 192KB 驻留上限内，可驻留运行（超限原版不会被系统杀，但无法驻留、关闭 jinsb 即停止），功能与原版一致。\n原版：脚本超 192KB 不驻留，划后台可继续运行但效率低一点、关闭 jinsb 即停止；画质为原样。精简版在007over统一测试源/精品源，与精简版二选一，勿同时启用。\n关键词：全透立体遮罩增强 全透立体遮罩增强 〔源：007over汉化合集〕",
    "section": "03 主屏幕",
    "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.i0czf.themesplus.orig-1.0.3-zh1.json?v=8b970332",
    "sha256": "8b970332540b384ddddec11b2ae1759d4af9d98516ce1c642452f055c42d79ab",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.i0czf.themesplus.orig.png"
-  },
-  {
-   "id": "com.i0czf.themesplus",
-   "name": "图标玻璃遮罩 · ThemesPlus（精简版）",
-   "version": "1.0.3-zh1",
-   "author": "i0czf · 007over汉化",
-   "description": "【优化版·精简】为图标叠加“全透立体遮罩”的玻璃特效层，并在图标下方加透明贴边阴影（默认 35% / 2pt）。叠加图与 10 档阴影已内嵌，无需把主题文件夹放入 jinsb/Themes；可在设置中开关玻璃叠层/图标阴影，并调节阴影不透明度与模糊。 本版将内嵌图片重编码精简（原尺寸不变，叠加图无损、阴影 alpha 近无损），脚本体积已降至 192KB 驻留上限内，可驻留运行（超限原版不会被系统杀，但无法驻留、关闭 jinsb 即停止），功能与原版一致。\n精简版：可驻留运行；与原版二选一，勿同时启用。\n关键词：全透立体遮罩增强 全透立体遮罩增强 〔源：007over汉化合集〕",
-   "section": "03 主屏幕",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.i0czf.themesplus-1.0.3-zh1.json?v=6be581a6",
-   "sha256": "6be581a6338f16e17d184db6bcf6533d094e90e9dfa52bf93d859c0c037c452b",
-   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.i0czf.themesplus.png"
   },
   {
    "id": "com.diditweaks.iconscale",
@@ -4947,7 +4947,7 @@
    "name": "桌面粒子特效 · 原版 · Hiệu ứng màn hình chính",
    "version": "2.7-zh1",
    "author": "Tiến · 007over汉化",
-   "description": "主屏幕粒子特效：落雪、气泡、流星、星雨、落叶、花瓣、萤火虫，密度与速度可调。\n⚠️原版：脚本约 256k，超 192KB 驻留上限，不能驻留（关闭 jinsb 即停止），画质原样；与精简版二选一，勿同时启用。\n同类「桌面飘雪/特效」勿同时启用多个\n更新：2.7 粒子层创建改为对象返回值传递（内部重构），特效与设置不变；脚本仍超 192KB，分原版与精简版并列。\n关键词：特效 飘雪 粒子 主屏幕 tiendz2k 〔源：007over汉化合集〕",
+   "description": "主屏幕粒子特效：落雪、气泡、流星、星雨、落叶、花瓣、萤火虫，密度与速度可调。\n⚠️原版：脚本约 256k，超 192KB 驻留上限，不能驻留（关闭 jinsb 即停止），画质原样；精简版在007over统一测试源/精品源，与精简版二选一，勿同时启用。\n同类「桌面飘雪/特效」勿同时启用多个\n更新：2.7 粒子层创建改为对象返回值传递（内部重构），特效与设置不变；脚本仍超 192KB，原版在整合源、精简版在007over统一测试源/精品源。\n关键词：特效 飘雪 粒子 主屏幕 tiendz2k 〔源：007over汉化合集〕",
    "section": "03 主屏幕",
    "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.tiendz2k.snow.orig-2.7-zh1.json?v=e2776db1",
    "sha256": "e2776db1084c37ffc46afaf31a0ba742fd20764cd7102b7a337862a55d477b28",
@@ -4963,17 +4963,6 @@
    "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.exlon360.confettitap-1.0.0-zh1.json?v=6b61ce8e",
    "sha256": "6b61ce8e5734478b49aade1e0aef5ed2a11ca3eb1008d7206c20e523f9eda3a8",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.exlon360.confettitap.png"
-  },
-  {
-   "id": "com.tiendz2k.snow",
-   "name": "桌面粒子特效 · 精简版 · Hiệu ứng màn hình chính",
-   "version": "2.7-zh1",
-   "author": "Tiến · 007over汉化",
-   "description": "主屏幕粒子特效：落雪、气泡、流星、星雨、落叶、花瓣、萤火虫，密度与速度可调。\n⚠️精简版：三张雪花精灵图量化压缩（尺寸不变），脚本约 162k，192KB 内可驻留，功能与原版一致；与原版二选一，勿同时启用。\n同类「桌面飘雪/特效」勿同时启用多个\n更新：2.7 粒子层创建改为对象返回值传递（内部重构），特效与设置不变；脚本仍超 192KB，分原版与精简版并列。\n关键词：特效 飘雪 粒子 主屏幕 tiendz2k 〔源：007over汉化合集〕",
-   "section": "03 主屏幕",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.tiendz2k.snow-2.7-zh1.json?v=76f33cfb",
-   "sha256": "76f33cfb8425e52ec41d952bc5ad3eb81d685ba53d61ba7df8a80315ec3a6181",
-   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.tiendz2k.snow.png"
   },
   {
    "id": "com.skylo.gridsize",
@@ -5662,12 +5651,12 @@
   {
    "id": "com.afnas.badgehider.settings",
    "name": "隐藏/玻璃角标 · 仅隐藏设置角标版 · GlassBadge",
-   "version": "2.2-zh1",
+   "version": "2.8-zh1",
    "author": "Afnas · 007over汉化 · 木斯修改",
-   "description": "在 GlassBadge 2.1-zh1 基础上增加「仅隐藏设置角标」：只去掉设置 App 的更新角标，其他 App 角标保持原样；原有隐藏全部/玻璃/紫色/蓝色/黑色角标与弹出摇晃、玻璃透明度保留。\n同类「隐藏角标」与 GlassBadge 原版二选一，勿同时启用。\n关键词：角标 设置 更新角标 玻璃 GlassBadge 〔源：007over汉化合集〕",
+   "description": "只去掉设置 App 的更新角标、其他 App 角标保持原样；也可隐藏全部角标，或换成玻璃/紫色/蓝色/黑色角标，带弹出摇晃与玻璃透明度调节。\n同类：与 GlassBadge 原版二选一，勿同时启用。\n更新：2.8-zh1 角标分类改为只判定一次并缓存，修复打开文件夹时文件夹角标闪现放大；设置项不变。\n关键词：角标 设置 更新角标 玻璃 GlassBadge 〔源：007over汉化合集〕",
    "section": "03 主屏幕",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.afnas.badgehider.settings-2.2-zh1.json?v=723bead0",
-   "sha256": "723bead079075395d53e75b02e9abf9c1f9d4d7fa6de211f8e78d0563234cb37",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.afnas.badgehider.settings-2.8-zh1.json?v=011bd398",
+   "sha256": "011bd3988b1f1c85600483cad8b46da29be821f2ef03ab35af3a979acdaa88b7",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.afnas.badgehider.settings.png"
   },
   {
@@ -6279,17 +6268,6 @@
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.radesau8.killxpro.png"
   },
   {
-   "id": "com.hjl.swipetowindow",
-   "name": "多任务上滑小窗 · Swipe to Window",
-   "version": "1.1",
-   "author": "HJL",
-   "description": "多任务界面把 App 卡片上滑到设定位置，直接变成悬浮小窗（复用 jinsb 内置 MilkyWay 小窗引擎），触发位置可调。\n⚠️注意：先在 jinsb 插件页打开 MilkyWay，否则小窗引擎不存在、上滑仍会关闭 App。\n同类：与悬浮小窗/多任务手势类同类，勿与同类上滑小窗插件同时启用。\n关键词：多任务 小窗 悬浮 MilkyWay Swipe to Window 〔源：007over汉化合集〕",
-   "section": "04 程序坞与多任务",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.hjl.swipetowindow-1.1.json?v=37458104",
-   "sha256": "37458104a9eb59a2288a37f654bc3e80dfc73ac4ae2d66c57ec5f136410b9a12",
-   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.hjl.swipetowindow.png"
-  },
-  {
    "id": "com.alaaya.switcherstyle",
    "name": "多任务卡片 · ★ 风格 · SwitcherStyle",
    "version": "1.3-zh1",
@@ -6431,6 +6409,17 @@
    "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.fluxxis.qennntwindows-1.11-zh1.json?v=40cf9c33",
    "sha256": "40cf9c332d80089c40797b941efe3aad7f9b5be8a987e976b54e156bde29117a",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.fluxxis.qennntwindows.png"
+  },
+  {
+   "id": "com.hjl.swipetowindow",
+   "name": "多任务小窗 · Swipe to Window",
+   "version": "2.2",
+   "author": "HJL",
+   "description": "多任务里把 App 卡片拖到屏幕顶部投放区，立即变成可移动、可缩放的悬浮小窗（复用 jinsb 内置 MilkyWay 引擎）；也可切回上滑距离触发，触发位置可调。\n⚠️注意：须先在 jinsb 插件页打开 MilkyWay 并注入成功，否则小窗引擎不存在。\n同类：与悬浮小窗/多任务手势类同类，勿与同类小窗插件同时启用。\n更新：2.2 大改重写：新增触发方式（默认顶部投放区，拖卡片到顶部投放；或上滑距离），移除旧 cancelSwipe；进入小窗后多任务黑屏卡片自动隐藏、关闭后恢复。\n关键词：多任务 小窗 悬浮 投放区 MilkyWay Swipe to Window 〔源：007over汉化合集〕",
+   "section": "04 程序坞与多任务",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.hjl.swipetowindow-2.2.json?v=5e02620f",
+   "sha256": "5e02620f6ff7a819ff260ab50611eb686e0d1276d7054774885691b157a7f7f2",
+   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.hjl.swipetowindow.png"
   },
   {
    "id": "com.xiaochen.flymewindow",
@@ -6587,6 +6576,17 @@
    "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/local.floatwindow.fan-1.2.4.json?v=9bf6b8b0",
    "sha256": "9bf6b8b0655d3e4e2d96e2cfe4490058885b325703aa9312206b23a88a114eae",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/local.floatwindow.fan.png"
+  },
+  {
+   "id": "com.example.milkywaylandscape",
+   "name": "悬浮窗口 · MilkyWay 横屏跟随",
+   "version": "3.9",
+   "author": "湿趴",
+   "description": "让 MilkyWay 悬浮窗跟着前台 App 横屏旋转，横屏游戏里不再 sideways；转回竖屏自动恢复，方向反了可在设置里翻转。\n⚠️注意：需要同时开启 MilkyWay 本体\n关键词：MilkyWay 横屏 悬浮窗 旋转 游戏 〔源：007over汉化合集〕",
+   "section": "04 程序坞与多任务",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.example.milkywaylandscape-3.9.json?v=b434370c",
+   "sha256": "b434370cf69bec8547049d489014dfd6183136878482c47e642f84e823418aa8",
+   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.example.milkywaylandscape.png"
   },
   {
    "id": "com.y03110619.mwplus",
@@ -8670,6 +8670,18 @@
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.mingzi.jinsb.powerappzh.png"
   },
   {
+   "id": "com.humanbugs.qqlite",
+   "name": "QQ 增强 Lite",
+   "version": "0.1",
+   "author": "humanbugs",
+   "description": "QQ 增强：防撤回（已撤回消息角标）、无限闪照、机型伪装（预设/自定义）、语音包替换与反检测，注入 QQ 生效。\n⚠️注意：机型伪装与反检测可能触发账号风控，请自行评估\n同类「QQ 增强」勿叠加启用相同功能\n关键词：QQ 防撤回 闪照 机型伪装 语音包 〔源：007over汉化合集〕",
+   "section": "06 应用增强 · 其他应用",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.humanbugs.qqlite-0.1.json?v=3b5b51fb",
+   "sha256": "3b5b51fb327fa3e244570ad77114fc40735f641300a54c1f543491f5d6ec567a",
+   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.humanbugs.qqlite.png",
+   "app": "com.tencent.mqq"
+  },
+  {
    "id": "com.rovelab.antirecall",
    "name": "QQ 防撤回 · QQ Anti-Recall",
    "version": "0.4-zh1",
@@ -8846,12 +8858,12 @@
   {
    "id": "com.long.tiktoktai27",
    "name": "TikTok 无水印下载 · TikTokTai 27",
-   "version": "0.1.0-zh1",
+   "version": "0.2.0-zh1",
    "author": "Long · 007over汉化",
-   "description": "注入 TikTok（亚洲版 com.ss.iphone.ugc.Ame）：下载按钮可存无水印视频（可选画质）、音乐、图片/图集与封面，链接在 App 内取得、不经第三方网站，不改 TikTok 内部函数。需开启「Stay without jinsb」。\n⚠️注入型：需在 Apps 页对 TikTok 点 Inject，关 App 后失效；视频与图片存入相册，音乐经分享面板存文件；美版 TikTok（musically）不在注入目标内。\n同类：与 TikTok 下载/去水印类同类，勿同时启用。\n关键词：TikTok 下载 无水印 视频 音乐 〔源：007over汉化合集〕",
+   "description": "注入 TikTok（亚洲版 com.ss.iphone.ugc.Ame）：悬浮按钮下载无水印视频（可选画质）、音乐、图片/图集与封面，链接在 App 内取得；另有去广告、匿名看主页/快拍、不报已读、保留被撤回消息、主页背景图、语音评论（新增项默认关，建议一次只开一项）。需开启「Stay without jinsb」。\n⚠️注入型：需在 Apps 页对 TikTok 点 Inject，关 App 后失效；下载时联网向 TikTok 媒体服务器取文件（链接 App 内取得、不经第三方网站），临时文件用后删除，视频/图片存入相册、音乐经分享面板存文件；匿名/不报已读/防撤回类功能可能违反 TikTok 服务条款并有封号风险，请尊重对方隐私预期；美版 TikTok（musically）不在注入目标内。\n同类：与 TikTok 下载/去水印类同类，勿同时启用。\n更新：0.2.0 新增去广告、匿名看主页、匿名看快拍、不报已读、保留被撤回消息、主页背景图、语音评论 7 项（默认关），插件内设置页可看每项挂钩状态。\n关键词：TikTok 下载 无水印 视频 音乐 去广告 防撤回 匿名 〔源：007over汉化合集〕",
    "section": "06 应用增强 · 其他应用",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.long.tiktoktai27-0.1.0-zh1.json?v=5641a78f",
-   "sha256": "5641a78f477b2abde6b45de7f75e98a7e5b490a9c068f187e54d114139966511",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.long.tiktoktai27-0.2.0-zh1.json?v=6b09caf1",
+   "sha256": "6b09caf1d03252081fe889ddd8004720beb04caa764afb5d79e736a88aabce36",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.long.tiktoktai27.png",
    "app": "com.ss.iphone.ugc.Ame"
   },
@@ -9590,12 +9602,12 @@
   {
    "id": "com.potato.sparkkeeper",
    "name": "抖音续火花 · 抖音一键续火花 · SparkKeeper",
-   "version": "2.0",
+   "version": "2.1",
    "author": "potato",
-   "description": "在抖音「消息」页点左侧「续火花」，自动扫描列表里有火花的好友，确认后静默发送续火花消息（内容可改，默认「续火花🔥」，今天已发过的可跳过）。注入抖音（com.ss.iphone.ugc.Aweme）。2.0 改走抖音发送接口，不再逐个打开聊天；首次使用需先手动给任意好友发一条普通文字消息让它学习格式，并先打开一次「消息」页。\n⚠️注意·自动发送：会以你的账号逐个给好友自动发消息，发送过程中不要操作手机；先用「仅检测不发送」核对名单，只给自己认识的好友发。频繁自动发送可能触发抖音风控，风险自担。\n同类：与抖音一键保存、抖音双击评论同为抖音注入插件，功能不重叠。\n更新：2.0 改走抖音发送接口静默发送，不再逐个打开聊天；首次需先手动发一条普通文字消息学习格式。\n关键词：抖音 续火花 SparkKeeper 自动发送 〔源：007over汉化合集〕",
+   "description": "静默续火花：在抖音「消息」页点左侧「续火花」，从通讯录找出有火花的好友，点一下直接调用抖音原生私信接口全部发送，不打开聊天页、无需确认（消息内容可改，默认「续火花🔥」，今天已发过的可跳过）。注入抖音（com.ss.iphone.ugc.Aweme）。首次若提示未就绪：按提示先点开任意好友聊天一次，或手动发一条普通文字消息后重试。\n⚠️注意·自动发送：会以你的账号无需确认逐个给好友自动发消息，发送过程中不要操作手机；先用「仅检测不发送」核对名单，只给自己认识的好友发。频繁自动发送可能触发抖音风控，风险自担。\n同类：与抖音一键保存、抖音双击评论同为抖音注入插件，功能不重叠。\n更新：2.1 改为通讯录静默全部发送、不再确认；新增「忽略今天已发过记录（每次全部重发）」，结果面板可重发未成功的。\n关键词：抖音 续火花 SparkKeeper 自动发送 〔源：007over汉化合集〕",
    "section": "06 应用增强 · 其他应用",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.potato.sparkkeeper-2.0.json?v=e9eb873c",
-   "sha256": "e9eb873c56980692e79f5ed9d88e5daa4e98d1aeec370c1a18836d96f2691866",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.potato.sparkkeeper-2.1.json?v=a49fd03c",
+   "sha256": "a49fd03ce09908ef855bd70a1cd4dd6819f8aec78a8b221918bf1f0954311ce6",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.potato.sparkkeeper.png",
    "app": "com.ss.iphone.ugc.Aweme"
   },
@@ -9984,6 +9996,18 @@
    "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.34306.dyyy-lite-mini-2.6.json?v=bb86d095",
    "sha256": "bb86d095927e1aecb56ff050b74c4a77c976a8fba74f6a200cbb25aa52f27069",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.34306.dyyy-lite-mini.png"
+  },
+  {
+   "id": "com.potato.neteasemusic",
+   "name": "网易云音乐下载 · NetEase Music Download",
+   "version": "1.2",
+   "author": "potato",
+   "description": "在网易云音乐里点悬浮按钮下载正在播放的歌曲，嵌入高清专辑封面与歌曲信息，导出到「文件」；长按按钮可粘贴链接/歌曲 ID 或按歌名搜索。\n⚠️注意：音质受账号权限限制，VIP/版权受限歌曲可能拿不到地址，插件会依次尝试官方接口、外链与第三方解析源；需保持 jinsb 的 Stay without jinsb 开启；仅保存自己有权使用的内容\n关键词：网易云 音乐 下载 MP3 封面 netease 〔源：007over汉化合集〕",
+   "section": "06 应用增强 · 其他应用",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.potato.neteasemusic-1.2.json?v=a0dbda0a",
+   "sha256": "a0dbda0a1c1b305943ecc378b90be6fa77bbb1387a5f77185529dca2e741e010",
+   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.potato.neteasemusic.png",
+   "app": "com.netease.cloudmusic"
   },
   {
    "id": "com.xiaom.meitu.adloc",
@@ -10381,6 +10405,18 @@
    "sha256": "8faba7a0e44a82412ce6c81b4b08b1154e6d52fe1896ede63c97246189b25838",
    "app": "com.tencent.xin",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.boshao.wechatlite.png"
+  },
+  {
+   "id": "com.humanbugs.wechatlite",
+   "name": "微信增强 Lite",
+   "version": "0.3",
+   "author": "humanbugs",
+   "description": "微信增强：防撤回、广告净化、头像圆角、全局圆角与发送文字红色，注入微信生效。\n⚠️注意：防撤回类功能请自行评估账号风险\n同类：与 boshao 的「微信增强 Lite」同名不同作者，二选一勿同时启用\n关键词：微信 防撤回 去广告 圆角 wechat 〔源：007over汉化合集〕",
+   "section": "06 应用增强 · 微信",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.humanbugs.wechatlite-0.3.json?v=4e69062c",
+   "sha256": "4e69062cf58977890b146342f4decf4fbc5c203cdebf2945d0cc6721c796c645",
+   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.humanbugs.wechatlite.png",
+   "app": "com.tencent.xin"
   },
   {
    "id": "com.34306.wechat-lite",
@@ -10786,14 +10822,14 @@
   {
    "id": "com.leguan.jinsb.edgequickpanel",
    "name": "侧边全能效率面板 · EdgeQuickPanel",
-   "version": "1.8.0",
+   "version": "1.9.3",
    "author": "樂樂觀",
-   "description": "屏幕侧边把手拉出毛玻璃快捷面板：亮度/音量滑块、常用开关、清后台、截屏、锁屏、手电筒、自定义入口与最近 App，布局/主题/手势可 DIY，中英双语。与边缘启动器、侧边栏音乐播放器同为侧边把手，勿同侧同时启用。\n更新：1.8.0 新增面板内可视化编辑布局，可直接控制每个开关/动作/App 的显示隐藏与排序，实时本地保存。\n关键词：侧边栏 快捷面板 效率 把手 控制中心 清后台 悬浮 edgequickpanel 效率与手势 〔源：007over汉化合集〕",
+   "description": "v1.9.3 (DEV)：移除蜂窝开关（iOS 27 上多路私有接口均不可用）；热点/录屏/夜览已真机实测有效。含横屏同步、电量/最近刷新、布局保滚动、选App分批加载、面板限高可滚、自动隐藏可视化多选（+ 里 ⊘）、收藏不限量（+ 里 ★）、横滑与长按磁贴、睡眠/日常场景、清后台二次确认、开关乐观高亮。 〔源：樂樂觀 实用源〕",
    "section": "08 效率与手势",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.leguan.jinsb.edgequickpanel-1.8.0.json?v=aeb348c7",
-   "sha256": "aeb348c75dcf882e7fd2b8f7498b3efe38a9e26b0c65aff3285d67d027b28c0d",
-   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.leguan.jinsb.edgequickpanel.png",
-   "only": "bar"
+   "only": "bar",
+   "file": "https://jinsb-plugins.leguandev.com/packages/com.leguan.jinsb.edgequickpanel-1.9.3.json",
+   "sha256": "461b349285ad74fd6d6e0d86d78bf112ec925920e187c15db03de9595c6be13c",
+   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.leguan.jinsb.edgequickpanel.png"
   },
   {
    "id": "com.yu.sidebutton",
@@ -11305,12 +11341,12 @@
   {
    "id": "com.newbie.sbshot",
    "name": "框选截图 · newbieShot",
-   "version": "2.0.3",
+   "version": "2.0.4",
    "author": "newbie",
-   "description": "状态栏/灵动岛两侧滑动触发 PinShot 式框选、标注、贴图工具栏（原生清晰度），带 OCR 识别与水印文字。编辑器借鉴 PinShot（MIT，保留署名）。\n同类：与框选贴图 PinShot、区域截图 HBShot/冷冷区域截图、框选截图 Snapper 同类，按触发方式与编辑功能选一，勿多开抢手势。\n更新：升至 2.0.3（上游未公布逐版内容）。\n关键词：框选截图 标注 贴图 OCR newbieShot PinShot 〔源：007over汉化合集〕",
+   "description": "状态栏/灵动岛两侧滑动触发 PinShot 式框选、标注、贴图工具栏（原生清晰度），带 OCR 识别与水印文字。编辑器借鉴 PinShot（MIT，保留署名）。\n⚠️注意：点「复制」会把截图图片写入剪贴板，点「文字」会把 OCR 识别出的文字写入剪贴板，均仅在点按时写入。\n同类：与框选贴图 PinShot、区域截图 HBShot/冷冷区域截图、框选截图 Snapper 同类，按触发方式与编辑功能选一，勿多开抢手势。\n更新：2.0.4 新增「贴图立即显示工具栏」开关（pinMenu，默认开）。\n关键词：框选截图 标注 贴图 OCR newbieShot PinShot 〔源：007over汉化合集〕",
    "section": "08 效率与手势",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.newbie.sbshot-2.0.3.json?v=c81308d4",
-   "sha256": "c81308d4d71aecf8f81ef9f68cd9254ef33849761255b18e1cdc508b8254f6dd",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.newbie.sbshot-2.0.4.json?v=15855f6b",
+   "sha256": "15855f6bf242f3173451b43526fa4baacc5b4e99a978c0d6e46b65942ee12ad5",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.newbie.sbshot.png"
   },
   {
@@ -11629,12 +11665,12 @@
   {
    "id": "com.evan.cornermenu",
    "name": "边角弧形菜单 · CornerMenu",
-   "version": "0.15",
+   "version": "0.16",
    "author": "Evan",
-   "description": "液态玻璃边角弧形菜单：从边角滑出弧形按钮（主页、锁屏、控制中心、通知、截图、手电、播放、上个应用、Siri、静音），可动态添加应用、浮窗拖动排序。\n⚠️注意：管理面板的「粘贴添加」会读取剪贴板文本解析 Bundle ID，仅在你点按时读取。\n更新：0.15 修复菜单关闭后触摸被菜单区域拦截（GPU 亮度传感器仅在菜单打开时启用、关闭立即隐藏），新增回顶部按钮。⚠️注意：管理面板「粘贴添加」会读取剪贴板文本解析 Bundle ID，仅在点按时读取。\n关键词：弧形菜单 边角 快捷菜单 CornerMenu 〔源：007over汉化合集〕",
+   "description": "液态玻璃边角弧形菜单：从边角滑出弧形按钮（主页、回顶部、锁屏、控制中心、通知、截图、手电、播放/暂停、上个应用、Siri、静音），可动态添加应用、浮窗拖动排序。\n⚠️注意：管理面板的「粘贴添加」会读取剪贴板文本解析 Bundle ID，仅在你点按时读取。\n更新：0.16 新增长按退出键弹出最近 5 个应用（未列入菜单的应用，暗色底衬浮层），长按触发时长可调（新增 enableRecentLayer/recentHoldSec 两项）。\n关键词：弧形菜单 边角 快捷菜单 最近应用 CornerMenu 〔源：007over汉化合集〕",
    "section": "08 效率与手势",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.evan.cornermenu-0.15.json?v=b7517f36",
-   "sha256": "b7517f36b0937619396a2b11de52cdb3030f85b1be3f758baa76766eab9e020d",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.evan.cornermenu-0.16.json?v=adbeeda4",
+   "sha256": "adbeeda417b4726f03528a27b4ae81897b7f7746b8ce6f945e88765e59660b0e",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.evan.cornermenu.png"
   },
   {
@@ -11768,6 +11804,17 @@
    "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.port.force120-1.0-zh1.json?v=1d821037",
    "sha256": "1d8210377e452056c909d7e1345bfdacbf223a22482d610cae7c0e6e49a100a5",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.port.force120.png"
+  },
+  {
+   "id": "com.manboy.jinsb.autoratswitch",
+   "name": "5G/4G 自动切换 · AutoRatSwitch",
+   "version": "1.0.0",
+   "author": "manboy",
+   "description": "5G 优先；数据卡 5G 信号持续弱时自动切 4G，过一段时间再探回 5G，连 Wi-Fi 时不切换。可调切 4G 的信号格数、弱信号持续秒数与探回间隔。\n⚠️注意：会自动切换蜂窝网络制式，切换瞬间可能短暂断网\n同类：由「状态栏双卡信号」拆出的独立插件，不影响右上角显示，可与之同开\n关键词：5G 4G 切网 信号 网络制式 〔源：007over汉化合集〕",
+   "section": "09 系统工具",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.manboy.jinsb.autoratswitch-1.0.0.json?v=32a1fed5",
+   "sha256": "32a1fed52f17663f6446e966bef18fdaa36c280a7e9d3e62d2d733424c52dbb9",
+   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.manboy.jinsb.autoratswitch.png"
   },
   {
    "id": "aoiw.dshguard",
@@ -12124,12 +12171,12 @@
   {
    "id": "com.bsxhb.hbappdata",
    "name": "应用数据 · HBAppData",
-   "version": "1.13",
+   "version": "1.14",
    "author": "bsxhb",
-   "description": "上滑图标（或长按菜单）查看与管理应用数据：清理缓存/数据、修改角标、降级、卸载、目录与更多信息。\n⚠️注意：清理缓存点按即删（Library/Caches 与 tmp，无确认）；清理数据删 Library/Documents/tmp（有确认）；卸载保留数据、降级/安装指定版本均有确认，降级查询会联网向 Apple 与第三方版本历史服务（apis.bilin.eu.org、app.agzy.cn、iosdump.apdoilaan.work、itunes.apple.com）发送应用标识；含复制路径到剪贴板、改角标与重命名\n与应用数据 AppData 同类，二选一\n更新：升至 1.13（上游未公布逐版内容）。\n关键词：应用数据 缓存 路径 hbappdata 〔源：007over汉化合集〕",
+   "description": "上滑图标（或长按菜单）查看与管理应用数据：清理缓存/数据、修改角标、降级、卸载、目录与更多信息。\n⚠️注意：清理缓存点按即删（Library/Caches 与 tmp，无确认）；清理数据删 Library/Documents/tmp（有确认）；卸载保留数据、降级/安装指定版本均有确认，降级查询会联网向 Apple 与第三方版本历史服务（apis.bilin.eu.org、app.agzy.cn、iosdump.apdoilaan.work、itunes.apple.com）发送应用标识；含复制路径到剪贴板、改角标与重命名。\n同类：与应用数据 AppData 同类，二选一。\n更新：升至 1.14（上游未公布逐版内容，设置项不变）。\n关键词：应用数据 缓存 路径 HBAppData 〔源：007over汉化合集〕",
    "section": "09 系统工具",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.bsxhb.hbappdata-1.13.json?v=7866f2a5",
-   "sha256": "7866f2a58bc4e0b1163b3f758f7853905d4c0a4f464f2a5929994c2cee2b9575",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.bsxhb.hbappdata-1.14.json?v=8d46a006",
+   "sha256": "8d46a006f45426988493ed0bcdb51a8b7c260f1d8409d4c6e163f55b05f2c55e",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.bsxhb.hbappdata.png"
   },
   {
@@ -12715,6 +12762,17 @@
    "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.spark.snowboard-2.0.6-zh1.json?v=9bb35321",
    "sha256": "9bb35321fc7dc518a4b4aa064250ebbedaa45d04a1cc4dd13786b8562bc50caf",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.spark.snowboard.png"
+  },
+  {
+   "id": "com.8dcool.lumacharge",
+   "name": "充电动画 · AirPower Animation",
+   "version": "0.1.26-zh1",
+   "author": "8DCool · 007over汉化",
+   "description": "插上充电器时弹出 AirPower 风格充电卡片动画，可切换预览、调整卡片停留秒数与偏移。\n⚠️注意：脚本约 179.5KB，接近 192KB 驻留上限，可能影响驻留稳定性，介意者慎开\n同类「充电动画」勿同时启用多个\n关键词：充电 AirPower animation battery 电量 锁屏 〔源：007over汉化合集〕",
+   "section": "10 外观动画",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.8dcool.lumacharge-0.1.26-zh1.json?v=201e08c7",
+   "sha256": "201e08c7f519865f7cc6edc668d64f94534f4ab585f285fcbd55fa59b4e48933",
+   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.8dcool.lumacharge.png"
   },
   {
    "id": "dev.0ruka.charge",
@@ -13632,14 +13690,25 @@
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.houdini27.retroos.png"
   },
   {
+   "id": "com.user.ios16",
+   "name": "外观 · iOS 16 经典外观 · iOS 16",
+   "version": "1.0.0-zh1",
+   "author": "@weepek · 007over汉化",
+   "description": "把液态玻璃换回 iOS 16 式磨砂外观：程序坞、文件夹、搜索、通知、键盘、控制中心分别可调；另带 iOS 16 经典多任务切换器与更轻快的最近应用打开速度。在主屏幕运行，无需注销。\n⚠️注意：实验性 Beta，作者自述未在真机验证，可能出现显示异常或卡顿，异常时关闭对应开关\n同类「去液态玻璃」勿同时启用\n关键词：iOS 16 液态玻璃 磨砂 外观 glass 多任务 〔源：007over汉化合集〕",
+   "section": "10 外观动画",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.user.ios16-1.0.0-zh1.json?v=77eab108",
+   "sha256": "77eab1088d04279d7b15ce72d886e05fc76fece528e6454fd6db4026b9db45ee",
+   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.user.ios16.png"
+  },
+  {
    "id": "com.fluxxis.noliquidglass",
    "name": "外观 · 去液态玻璃 · NoLiquidGlass",
-   "version": "1.2-zh1",
-   "author": "Fluxxis · 007over汉化",
-   "description": "把液态玻璃换回磨砂外观：Dock、文件夹与应用资源库、搜索、通知、键盘、控制中心、Wi-Fi 菜单等十三处分别可调。\n⚠️注意：关闭插件后需注销（respring）才恢复液态玻璃\n更新：1.2 改为十三项分项开关（Dock/文件夹/搜索/通知/键盘/控制中心等分别可调），移除图标与表面两项。\n关键词：液态玻璃 磨砂 iOS 18 外观 glass 〔源：007over汉化合集〕",
+   "version": "1.3-zh1",
+   "author": "Fluxxis, after meowfox · 007over汉化",
+   "description": "把液态玻璃换回磨砂外观：Dock、文件夹与应用资源库、搜索、通知、信息横幅、键盘、控制中心、Wi-Fi 菜单等十四处分别可调。移植自 meowfox 的 noglass。\n⚠️注意：关闭插件后需注销（respring）才恢复液态玻璃；信息 App 本身无法注入，只处理 SpringBoard 里的信息横幅、锁屏通知与回复界面。\n更新：1.3 新增「信息与信息横幅」分项开关。\n关键词：液态玻璃 磨砂 iOS 18 外观 glass 〔源：007over汉化合集〕",
    "section": "10 外观动画",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.fluxxis.noliquidglass-1.2-zh1.json?v=a2e95303",
-   "sha256": "a2e95303b29b6a82ce507fbf0178fd09f11a2280e2efd5393307bf16beacc2a6",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.fluxxis.noliquidglass-1.3-zh1.json?v=abc9fa9b",
+   "sha256": "abc9fa9b7ad4a1d6b53d9d65c4fe2c834c9d9177f9ac07c82cc541d7a6ba86e5",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.fluxxis.noliquidglass.png"
   },
   {
@@ -13788,12 +13857,12 @@
   {
    "id": "com.mazen.pointerlab",
    "name": "系统指针 · PointerLab Cursor",
-   "version": "3.3-zh1",
+   "version": "4.1-zh1",
    "author": "MAZEN · 007over汉化",
-   "description": "把系统指针换成 Mac 指针：按指针效果切换箭头、手形与 I 形文本指针，带辅助功能指针材质（对比度/描边），由 SpringBoard 驱动；大小可调。外接鼠标/触控板时可见。\n⚠️注意：指针形状由系统辅助功能设置共同决定。\n更新：3.3 按指针效果切换 Mac 箭头/手形/I 形文本指针，iPhone 限制已永久解除。\n关键词：指针 光标 鼠标 PointerLab Cursor 〔源：007over汉化合集〕",
+   "description": "把系统指针换成 Mac 指针：按指针效果切换箭头、手形与 I 形文本指针，带辅助功能指针材质（对比度/描边），由 SpringBoard 驱动；大小可调。外接鼠标/触控板时可见。\n⚠️注意：指针形状由系统辅助功能设置共同决定。\n更新：4.1 悬停区域材质改为区域级规则（材质亮度/视觉强度拉满、关闭覆盖阴影），Mac 箭头/手形/I 形文本指针保持。\n关键词：指针 光标 鼠标 PointerLab Cursor 〔源：007over汉化合集〕",
    "section": "10 外观动画",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.mazen.pointerlab-3.3-zh1.json?v=50ece396",
-   "sha256": "50ece396f9f9650f28bdb16f7f8abef25fafbce2a9e78b2e47374687a0a6c021",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.mazen.pointerlab-4.1-zh1.json?v=cf36dbec",
+   "sha256": "cf36dbecb065bd45d776803d592a0d0b60c170570263964842cc792f6f2d7cad",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.mazen.pointerlab.png"
   },
   {
@@ -14165,22 +14234,11 @@
    "name": "桌面宠物 · Shimeji（原版）",
    "version": "1.2-zh1",
    "author": "Skylo, TomerGamerTV · 007over汉化",
-   "description": "小家伙们住在你的主屏幕上：走来走去、爬屏幕边缘、绕着灵动岛爬并吊在下面、站在程序坞上（iPad 程序坞也可以）、打盹，还能被抓起来扔出去。也可以加载你自己的 Shimeji 宠物包。本版将内置帧图降尺寸、量化并去除重复帧，脚本体积已降至 192KB 驻留上限内，可驻留运行（超限原版不会被系统杀，但无法驻留、关闭 jinsb 即停止），功能与原版一致（画面略柔和）。原作：Skylo 的 Sproutling 分支，TomerGamerTV 制作，受 pixelomer 的 Shijima 启发。\n原版：脚本超 192KB 不驻留，划后台可继续运行但效率低一点、关闭 jinsb 即停止；画质为原样。与精简版二选一，勿同时启用。\n关键词：桌面宠物 Shimeji Shimeji 〔源：007over汉化合集〕",
+   "description": "小家伙们住在你的主屏幕上：走来走去、爬屏幕边缘、绕着灵动岛爬并吊在下面、站在程序坞上（iPad 程序坞也可以）、打盹，还能被抓起来扔出去。也可以加载你自己的 Shimeji 宠物包。本版将内置帧图降尺寸、量化并去除重复帧，脚本体积已降至 192KB 驻留上限内，可驻留运行（超限原版不会被系统杀，但无法驻留、关闭 jinsb 即停止），功能与原版一致（画面略柔和）。原作：Skylo 的 Sproutling 分支，TomerGamerTV 制作，受 pixelomer 的 Shijima 启发。\n原版：脚本超 192KB 不驻留，划后台可继续运行但效率低一点、关闭 jinsb 即停止；画质为原样。精简版在007over统一测试源/精品源，与精简版二选一，勿同时启用。\n关键词：桌面宠物 Shimeji Shimeji 〔源：007over汉化合集〕",
    "section": "11 趣味娱乐",
    "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.tomergamertv.shimeji.orig-1.2-zh1.json?v=a87a77f5",
    "sha256": "a87a77f506fbb80da05d99c4b3d197687f74269cbe224e2afd7286ba9f7bbce0",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.tomergamertv.shimeji.orig.png"
-  },
-  {
-   "id": "com.tomergamertv.shimeji",
-   "name": "桌面宠物 · Shimeji（精简版）",
-   "version": "1.2-zh1",
-   "author": "Skylo, TomerGamerTV · 007over汉化",
-   "description": "【优化版·精简】小家伙们住在你的主屏幕上：走来走去、爬屏幕边缘、绕着灵动岛爬并吊在下面、站在程序坞上（iPad 程序坞也可以）、打盹，还能被抓起来扔出去。也可以加载你自己的 Shimeji 宠物包。本版将内置帧图降尺寸、量化并去除重复帧，脚本体积已降至 192KB 驻留上限内，可驻留运行（超限原版不会被系统杀，但无法驻留、关闭 jinsb 即停止），功能与原版一致（画面略柔和）。原作：Skylo 的 Sproutling 分支，TomerGamerTV 制作，受 pixelomer 的 Shijima 启发。\n精简版：可驻留运行；与原版二选一，勿同时启用。\n关键词：桌面宠物 Shimeji Shimeji 〔源：007over汉化合集〕",
-   "section": "11 趣味娱乐",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.tomergamertv.shimeji-1.2-zh1.json?v=efc56c3d",
-   "sha256": "efc56c3df3de677d7ff5f7b030b1f7fef63cf310807adadb0d3c49a9ec14d7b0",
-   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.tomergamertv.shimeji.png"
   },
   {
    "id": "com.yu.desktoppet",
@@ -14442,24 +14500,24 @@
   {
    "id": "com.waplus.whatsapp",
    "name": "WhatsApp 增强 · WAPlus",
-   "version": "1.1.13-zh1",
+   "version": "1.1.14-zh1",
    "author": "mo-mo3ty · 007over汉化",
-   "description": "WhatsApp 全能增强：冻结最后上线、关已读回执、隐藏输入中、匿名看状态、语音不显已播放、防撤回、阅后即焚不限次与截图解锁、7 种应用主题、隐藏选定聊天、无限置顶与转发、界面清理等开关。\n⚠️特殊栏位：含阅后即焚绕过、防撤回与隐身类功能，可能违反 WhatsApp 服务条款并有封号风险，自行承担后果；请尊重对方隐私预期。\n同类：与 WhatsApp 增强 WeA Lite、WhatsApp++ Lite 同类，多选一，勿同时启用\n更新：升至 1.1.13（上游未公布逐版内容）。\n关键词：WhatsApp 增强 防撤回 阅后即焚 已读 隐身 waplus 主题 隐藏聊天 〔源：007over汉化合集〕",
+   "description": "WhatsApp 全能增强：冻结最后上线、关已读回执、隐藏输入中、匿名看状态、语音不显已播放、防撤回、阅后即焚不限次与截图解锁、7 种应用主题、隐藏选定聊天、无限置顶与转发、界面清理等开关。\n⚠️特殊栏位：含阅后即焚绕过、防撤回与隐身类功能，可能违反 WhatsApp 服务条款并有封号风险，自行承担后果；请尊重对方隐私预期。\n同类：与 WhatsApp 增强 WeA Lite、WhatsApp++ Lite 同类，多选一，勿同时启用\n更新：1.1.14 改进防撤回消息定位（按 stanzaID 与 CoreData 对象 ID 跨上下文找回被撤回消息）。\n关键词：WhatsApp 增强 防撤回 阅后即焚 已读 隐身 waplus 主题 隐藏聊天 〔源：007over汉化合集〕",
    "section": "99 特殊 · 实验/损坏/慎用",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.waplus.whatsapp-1.1.13-zh1.json?v=bfb9d9fe",
-   "sha256": "bfb9d9fe132facb8ef532c5302c4eee2a3b57b5fa0f3739a0505f7dc9a9ca860",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.waplus.whatsapp-1.1.14-zh1.json?v=88d8f4f5",
+   "sha256": "88d8f4f5f5ac794b6f4fc2dc47ccd85a135c7e19bce7c6d14e602522a063bfe7",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.waplus.whatsapp.png",
    "app": "net.whatsapp.WhatsApp"
   },
   {
    "id": "com.waplus.whatsapp.business",
    "name": "WhatsApp 增强 · WAPlus Business",
-   "version": "1.1.13-zh1",
+   "version": "1.1.14-zh1",
    "author": "mo-mo3ty · 007over汉化",
-   "description": "WhatsApp Business 全能增强：冻结最后上线、关已读回执、隐藏输入中、匿名看状态、语音不显已播放、防撤回、阅后即焚不限次与截图解锁、7 种应用主题、隐藏选定聊天、无限置顶与转发、界面清理等开关。\n⚠️特殊栏位：含阅后即焚绕过、防撤回与隐身类功能，可能违反 WhatsApp 服务条款并有封号风险，自行承担后果；请尊重对方隐私预期。\n同类：与 WhatsApp 增强 WeA Lite、WhatsApp++ Lite 同类，多选一，勿同时启用\n更新：升至 1.1.13（上游未公布逐版内容）。\n关键词：WhatsApp 增强 防撤回 阅后即焚 已读 隐身 waplus 主题 隐藏聊天 〔源：007over汉化合集〕",
+   "description": "WhatsApp Business 全能增强：冻结最后上线、关已读回执、隐藏输入中、匿名看状态、语音不显已播放、防撤回、阅后即焚不限次与截图解锁、7 种应用主题、隐藏选定聊天、无限置顶与转发、界面清理等开关。\n⚠️特殊栏位：含阅后即焚绕过、防撤回与隐身类功能，可能违反 WhatsApp 服务条款并有封号风险，自行承担后果；请尊重对方隐私预期。\n同类：与 WhatsApp 增强 WeA Lite、WhatsApp++ Lite 同类，多选一，勿同时启用\n更新：1.1.14 改进防撤回消息定位（按 stanzaID 与 CoreData 对象 ID 跨上下文找回被撤回消息）。\n关键词：WhatsApp 增强 防撤回 阅后即焚 已读 隐身 waplus 主题 隐藏聊天 〔源：007over汉化合集〕",
    "section": "99 特殊 · 实验/损坏/慎用",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.waplus.whatsapp.business-1.1.13-zh1.json?v=f752e4bb",
-   "sha256": "f752e4bbb278a17ac28c9b909be53212c0122ee3a4e06a0895112ed603299e7c",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.waplus.whatsapp.business-1.1.14-zh1.json?v=619b1f12",
+   "sha256": "619b1f12a959114cbdf3ab86291ad7e903d9609946de5d7a7caebf98f7ee7bc6",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.waplus.whatsapp.business.png",
    "app": "net.whatsapp.WhatsAppSMB"
   },
@@ -14610,6 +14668,18 @@
    "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.yourname.myfirsttweak-1.5-zh1.json?v=b9e5c63a",
    "sha256": "b9e5c63a1c85adba1e89054cd46a8d5ce992f4d3aa7a7ecc13c8581f4dffca63",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.yourname.myfirsttweak.png"
+  },
+  {
+   "id": "com.humanbugs.arknights.skinunlock",
+   "name": "明日方舟皮肤解锁 · Skin Unlock",
+   "version": "0.1-zh1",
+   "author": "humanbugs · 007over汉化",
+   "description": "注入明日方舟，解锁皮肤显示（本地生效）。\n⚠️注意：解锁类插件，存在账号封禁风险，使用后果自负；偏移针对游戏 2.8.01 Build 84，游戏更新后可能失效或闪退；需开启驻留模式（Resident）\n关键词：明日方舟 arknights 皮肤 解锁 skin 〔源：007over汉化合集〕",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.humanbugs.arknights.skinunlock-0.1-zh1.json?v=fad508e7",
+   "sha256": "fad508e70e21c26c3e9c8cb761f82516df71e44e3884863e242539aa7e5c52ff",
+   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.humanbugs.arknights.skinunlock.png",
+   "app": "com.hypergryph.arknights"
   },
   {
    "id": "com.houdini27.mobilegoose",
@@ -15091,17 +15161,6 @@
    "icon": "https://jinsb.mommy.wiki/icons/com.skylo.dynamicnotch.png"
   },
   {
-   "id": "com.8dcool.lumacharge",
-   "name": "AirPower充电动画(AirPower Animation)",
-   "version": "0.1.26",
-   "author": "8DCool",
-   "section": "Tweaks",
-   "description": "AirPower充电动画(AirPower Charging Animation) 〔源：8DCool · JinSB〕",
-   "file": "https://8dcool.github.io/jinsb/packages/com.8dcool.lumacharge-0.1.26.json",
-   "sha256": "2e7385a29c395263f40e3c6c418f721c56829a81f6f56bec0c981b72b8a36fa6",
-   "icon": "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main/icon.png"
-  },
-  {
    "id": "com.lxrenz.legacycc.diag",
    "name": "LegacyCC Diagnostic",
    "version": "1.1",
@@ -15126,12 +15185,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.122.0",
+   "version": "0.123.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.122.0：修复 QQ 音乐把实时歌词写进 Title、把“歌名 - 歌手”写进 Artist 导致用歌词搜封面和每句歌词反复搜索的问题；现在解析真实歌名/歌手，一首歌只查一次。优先用 QQ 音乐歌曲详情取封面，网易云兜底；并优先读取系统音波颜色作为歌词/外圈强调色，读不到才用封面取色。外圈展开时隐藏速度提升到 0.15 秒级。 〔源：Q〕",
+   "description": "系统级灵动岛歌词 0.123.0：取色只使用网络搜索到的专辑封面，并改为综合封面主要彩色色块、忽略白灰背景，白底蓝色封面会取蓝色而不是白色，更贴近专辑。去掉读取系统音波颜色。保留 QQ 音乐真实歌名/歌手解析（Title 是歌词、Artist 是“歌名 - 歌手”）和切歌只查一次；QQ 音乐封面优先、网易云兜底。灵动岛展开或切回播放器前台时，外圈改为 0.05 秒检测隐藏。 〔源：Q〕",
    "section": "灵动岛",
-   "file": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/packages/my.source.islandlyrics-0.122.0.json",
-   "sha256": "73252de95306672b4e0e08ca5f0dced983b9043ffc195c5462e90d7295c99aeb",
+   "file": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/packages/my.source.islandlyrics-0.123.0.json",
+   "sha256": "c836dc15441f19f57fde5c09da414d5183ba6877056a00de41d9045630ef9f47",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/my.source.islandlyrics.png"
   },
   {
@@ -15154,7 +15213,7 @@
    "section": "状态栏",
    "file": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/packages/local.duobar.capsule.dualsim-1.2.5.json",
    "sha256": "7a1d118fa247d16af3c338d1c90b3da6088a988c826419c8de55656ecc00f302",
-   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/local.duobar.capsule.dualsim.png"
+   "icon": "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main/icon.png"
   },
   {
    "id": "cn.nodim.jinsb",
