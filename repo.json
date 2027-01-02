@@ -235,8 +235,8 @@
    "author": "Adnan · 007over汉化",
    "description": "在设置里填图片 URL 或文件路径，灵动岛内常显该图片；注入前先注销。jinsb 没有选图器，推荐 16:9 宽图。填 URL 时会联网下载该图片。\n⚠️注意\n同类「灵动岛常显图片」12 选 1，勿同时启用\n关键词：状态栏与灵动岛 下载 download 〔源：007over汉化合集〕",
    "section": "01 状态栏与灵动岛",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.adnan120hz.dynamicislandcustomphoto-1.1.1-zh1.json?v=9263890e",
-   "sha256": "9263890e3acfc5b3a8a7eb6084f0f093d08a4e5c5c884b35c935499f5bb6e49b",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.adnan120hz.dynamicislandcustomphoto-1.1.1-zh1.json?v=2dec9460",
+   "sha256": "2dec94609393c1d455f68d06a766bfefd4533e770eac902c9b2c0605e5ad388f",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.adnan120hz.dynamicislandcustomphoto.png"
   },
   {
@@ -279,8 +279,8 @@
    "author": "Adnan · 007over汉化",
    "description": "灵动岛内常显哆啦A梦、大雄与静香的图片。注入前先注销主屏幕。\n同类「灵动岛常显图片」12 选 1，勿同时启用\n关键词：状态栏与灵动岛 〔源：007over汉化合集〕",
    "section": "01 状态栏与灵动岛",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.adnan120hz.dynamicislanddoraemon-1.0.0-zh1.json?v=5a84e298",
-   "sha256": "5a84e2988e9dc2443edd89af21803502d4a6f9ea7e0e14f7fcc0918f008d9bbf",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.adnan120hz.dynamicislanddoraemon-1.0.0-zh1.json?v=9c8c9234",
+   "sha256": "9c8c9234b66a2b94160fe4002a91bbc1da15a4736744081ec67935365c1a39e1",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.adnan120hz.dynamicislanddoraemon.png"
   },
   {
@@ -301,8 +301,8 @@
    "author": "Adnan · 007over汉化",
    "description": "灵动岛位置常显一条纯黑色岛体。注入前先注销主屏幕（Respring）。\n同类「灵动岛常显图片」12 选 1，勿同时启用\n关键词：状态栏与灵动岛 〔源：007over汉化合集〕",
    "section": "01 状态栏与灵动岛",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.adnan120hz.alwaysshowdynamicisland-1.0.0-zh1.json?v=452452b5",
-   "sha256": "452452b5d1d02851963c019404f0391381755f38cd9cc9269e2628d795a31de6",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.adnan120hz.alwaysshowdynamicisland-1.0.0-zh1.json?v=56f875a7",
+   "sha256": "56f875a7de959013b1269f8dd5743296fceee0c62aefc32297cf0e0d93d0c63d",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.adnan120hz.alwaysshowdynamicisland.png"
   },
   {
@@ -312,8 +312,8 @@
    "author": "Adnan · 007over汉化",
    "description": "灵动岛内常显海贼王图片。注入前先注销主屏幕。\n同类「灵动岛常显图片」12 选 1，勿同时启用\n关键词：状态栏与灵动岛 〔源：007over汉化合集〕",
    "section": "01 状态栏与灵动岛",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.adnan120hz.dynamicislandonepiece-1.0.0-zh1.json?v=b3e93e6d",
-   "sha256": "b3e93e6d9dd1a538ff76647e9f51acdce33c097371c614c4a808f32975b500f7",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.adnan120hz.dynamicislandonepiece-1.0.0-zh1.json?v=2a98d9d2",
+   "sha256": "2a98d9d2a18127527e125ddea9227aa8581b2900b615fd7c759e2e1e823d7816",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.adnan120hz.dynamicislandonepiece.png"
   },
   {
@@ -323,8 +323,8 @@
    "author": "Adnan · 007over汉化",
    "description": "灵动岛内常显火影忍者图片。注入前先注销主屏幕。\n同类「灵动岛常显图片」12 选 1，勿同时启用\n关键词：状态栏与灵动岛 〔源：007over汉化合集〕",
    "section": "01 状态栏与灵动岛",
-   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.adnan120hz.dynamicislandnaruto-1.0.1-zh1.json?v=8c48e0cf",
-   "sha256": "8c48e0cf301842b9d9a7892251041f62985ab30e5c613ecc6d6334a9158e05e0",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/com.adnan120hz.dynamicislandnaruto-1.0.1-zh1.json?v=7653d24f",
+   "sha256": "7653d24fd6294b1359d038136fb9dc12e5ed61ea537f90792593c6a580999d15",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.adnan120hz.dynamicislandnaruto.png"
   },
   {
@@ -9414,12 +9414,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.80.0",
+   "version": "0.81.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.80.0：hook MPUNowPlayingController 的更新方法，捕获 SpringBoard 正在使用的控制器实例，再读取 currentNowPlayingArtwork/currentNowPlayingInfo 取专辑色；无截图。 〔源：Q〕",
+   "description": "系统级灵动岛歌词 0.81.0：从灵动岛宿主视图的响应链/视图控制器读取当前 artwork；同时主动加载 MediaPlayer 并 hook MPUNowPlayingController 捕获真实控制器；仍无截图。 〔源：Q〕",
    "section": "灵动岛",
-   "file": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/packages/my.source.islandlyrics-0.80.0.json",
-   "sha256": "630c2a555f27e05bddb22e0f25930be7e57b03ca9b002d5baa1f4ddd7b60cb59",
+   "file": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/packages/my.source.islandlyrics-0.81.0.json",
+   "sha256": "bc5f51600f29124fddb751e483eaa631a8c70a7ff4eb7dbd571cc8b397d87ccb",
    "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/my.source.islandlyrics.png"
   },
   {
