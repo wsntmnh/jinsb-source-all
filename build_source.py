@@ -190,6 +190,8 @@ def main():
     # 本地汉化包（packages-local/*.json）：上游新版未汉化时我们自己汉化放源里。
     # 同 id 按版本号竞争：本地汉化版胜过同版英文版，上游出更新版本时自动让位。
     # 悬浮窗专业版 3.0.0：Ws 2027-01-02 要求只汉化不改功能，本地包 3.0.0-zh1（上游出更高版自动让位）。
+    # 微信防撤回提示 1.1.1 / 微信消息时间 1.2.2：Ws 装的是 John-Herry 越南语版，
+    # 中文原版同版本号不会触发更新，故本地包升为 -zh1 只汉化不改功能（脚本与原版一致）。
     local_dir = Path(__file__).parent / "packages-local"
     for lf in sorted(local_dir.glob("*.json")) if local_dir.is_dir() else []:
         try:
@@ -198,7 +200,7 @@ def main():
             print(f"本地汉化包读取失败 {lf.name} :: {e}"); continue
         if not lp.get("id"):
             continue
-        entry = {k: lp[k] for k in ("id","name","version","author","description","section") if k in lp}
+        entry = {k: lp[k] for k in ("id","name","version","author","description","section","app") if k in lp}
         entry["file"] = f"{RAW_BASE}/packages-local/{lf.name}"
         entry["sha256"] = hashlib.sha256(lf.read_bytes()).hexdigest()
         if lp.get("iconData"):
