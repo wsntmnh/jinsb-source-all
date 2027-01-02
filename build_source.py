@@ -3,7 +3,8 @@
 只合并源的元数据（packages 列表），插件文件仍指向原源地址，不下载、不执行插件代码。
 用法: python3 build_source.py [输出目录]
 """
-import json, re, sys, urllib.request, urllib.parse, hashlib, base64
+import json, re, sys, urllib.request, urllib.parse, urllib.error, hashlib, base64
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 # 用户提供的全部源（目录型地址自动补 repo.json 尝试）
@@ -36,6 +37,24 @@ SOURCES = [
  "https://raw.githubusercontent.com/Strezzy/jinsb-tweaks/main/repo.json",
  "https://romashkatea.github.io/jinsb-tweaks/repo.json",
  "https://raw.githubusercontent.com/Bighulu/jinsb-all-in-one/main/repo.json",
+ # 2027-01-02 修复404新增：007over合集新条目 packages 文件未推送（repo.json先行），
+ # 加入原作者源作同id可用版兜底（islandVolume/StatusPill/Cask3等）
+ "https://raw.githubusercontent.com/slashgohu/jinsb-tweaks/main/repo.json",
+ "https://urzex-cool.github.io/AniTime-Source/repo.json",
+ "https://raw.githubusercontent.com/Cla33ic/jinsb-tweaks/main/public/repo.json",
+ "https://raw.githubusercontent.com/Xiemu129/jinsb-tweaks/main/repo.json",
+ "https://raw.githubusercontent.com/mattisklein/jinsb-source/main/repo.json",
+ "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
+ "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/repo.json",
+ "https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main/repo.json",
+ "https://raw.githubusercontent.com/butterflycrusader/jinsb-video-wallpaper/main/public/repo.json",
+ "https://justaiden9.github.io/repo.json",
+ "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/repo.json",
+ "https://raw.githubusercontent.com/GZTY959/jinsb-source/main/repo.json",
+ "https://raw.githubusercontent.com/H250604/jinsb-source/main/repo.json",
+ "https://raw.githubusercontent.com/lxreeeeeeeeenz/LegacyCC/main/LegacyCC_source.json",
+ "https://raw.githubusercontent.com/stackrainbow/sunbird-lite/main/source.json",
+ "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
 ]
 
 RAW_BASE = "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main"
@@ -73,10 +92,33 @@ def absolutize(pkg, base_url):
             p[k] = [urllib.parse.urljoin(base_url, x) if isinstance(x,str) and not x.startswith(("http://","https://","data:")) else x for x in p[k]]
     return p
 
+def link_status(u):
+    """下载链接状态：200可用；404/410为坏链接；其它(403/超时等)不判死，避免误杀。"""
+    if not u:
+        return None
+    for method in ("HEAD", "GET"):
+        try:
+            req = urllib.request.Request(u, headers={"User-Agent":"Mozilla/5.0 jinsb-source-all"}, method=method)
+            with urllib.request.urlopen(req, timeout=20) as r:
+                if method == "GET":
+                    r.read(1024)
+                return r.status
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410):
+                return e.code
+            if method == "HEAD" and e.code in (405, 501):
+                continue
+            return e.code
+        except Exception:
+            if method == "HEAD":
+                continue
+            return None
+    return None
+
 def main():
     out = Path(sys.argv[1] if len(sys.argv)>1 else ".")
     out.mkdir(parents=True, exist_ok=True)
-    report, best, img_cand = [], {}, {}
+    report, best, img_cand, all_cand = [], {}, {}, {}
     # 上一版数据：某个上游源临时抓不到时，保留它独有的旧插件，避免大全被刷掉
     prev_pkgs, prev_names = [], {}
     try:
@@ -122,6 +164,7 @@ def main():
                      1 if "-zh" in str(p.get("version") or "") else 0,
                      0 if "\n" in (p.get("name") or "") else 1,
                      len(p))
+            all_cand.setdefault(p["id"], []).append((score, p))
             cur = best.get(p["id"])
             if cur is None or score > cur[0]:
                 best[p["id"]] = (score, p)
@@ -135,9 +178,35 @@ def main():
         if m and m.group(1) in failed_names:
             q = dict(p); q["_from"] = m.group(1)
             q["description"] = re.sub(r"\s*〔源：.+?〕\s*$", "", q.get("description") or "")
-            best[q["id"]] = ((0,), q); carried += 1
+            best[q["id"]] = ((0,), q); all_cand.setdefault(q["id"], []).append(((0,), q)); carried += 1
     if carried:
         print(f"保留抓取失败源的旧插件 {carried} 个（源：{'、'.join(sorted(failed_names))}）")
+    # 下载链接校验：首选版 file 404/410 时换同id其它源可用版；全坏则剔除该插件，
+    # 避免 jinsb 里点获取报404（2027-01-02 islandVolume 等57个007over新条目）。
+    # 内嵌 script 型无 file，视为可用。403/超时不判死（可能是限流），保留首选。
+    def pkg_url(p):
+        return p.get("file") or p.get("download") or p.get("url")
+    urls = sorted({pkg_url(p) for cands in all_cand.values() for _, p in cands if pkg_url(p)})
+    with ThreadPoolExecutor(max_workers=24) as ex:
+        status = dict(zip(urls, ex.map(link_status, urls)))
+    fixed, dropped = [], []
+    for pid, cands in all_cand.items():
+        cands.sort(key=lambda x: x[0], reverse=True)
+        chosen = None
+        for score, p in cands:
+            u = pkg_url(p)
+            if not u or status.get(u) not in (404, 410):
+                chosen = (score, p); break
+        if chosen is None:
+            dropped.append(cands[0][1]); best.pop(pid, None)
+        else:
+            if chosen[1] is not cands[0][1]:
+                fixed.append((cands[0][1], chosen[1]))
+            best[pid] = chosen
+    for old, new in fixed:
+        print(f"换可用版 {old.get('name')} {old.get('version')}({old.get('_from')},404) -> {new.get('version')}({new.get('_from')}) {pkg_url(new) or '内嵌script'}")
+    for p in dropped:
+        print(f"剔除坏链接 {p.get('name')} {p.get('version')} {pkg_url(p)}")
     packages = []
     for _, p in best.values():
         # 显示图片：本份没有、或 iconData 过大时，用同 id 其它源的图片补
