@@ -3847,12 +3847,12 @@
   {
    "id": "com.johnherry.floatwindow",
    "name": "悬浮窗专业版 · Floating Window Pro",
-   "version": "2.9.6-zh1",
+   "version": "2.9.6-zh2",
    "author": "John Herry · 逆天魔自用汉化",
-   "description": "iOS 悬浮应用窗口，通过 jinsb 2.x 在 SpringBoard 内运行。无需越狱，与 jinsb 内置 MilkyWay 相互独立。原作 John Herry；此版本加入可调边栏、拖动修复、更新检查。\n\n打开：应用切换器里长按卡片，或长按主屏幕图标选「在悬浮窗中打开」。\n顶栏：拖动移动。拖到屏幕角落挂在那里，拖到另一边缘缩成半隐藏图标，双击全屏。\n底栏：上滑关闭。\n底角：拖动调整大小。\n\n2.9.6：应用切换横屏时小窗内也横屏、窗口随之转动；新增开关——正常打开该应用时把窗口移到屏幕右边缘而不是关闭。\n2.9.5：正常打开该应用时窗口自动关闭（可关）。\n⚠️注意：含更新检查，会向作者仓库请求版本号\n同类「悬浮窗口」勿与 MilkyWay 类插件同时启用\n关键词：悬浮窗 窗口 floating window 〔源：逆天魔自用汉化〕",
+   "description": "iOS 悬浮应用窗口，通过 jinsb 2.x 在 SpringBoard 内运行。无需越狱，与 jinsb 内置 MilkyWay 相互独立。原作 John Herry；此版本加入可调边栏、拖动修复、更新检查。\n\n打开：应用切换器里长按卡片，或长按主屏幕图标选「在悬浮窗中打开」。\n顶栏：拖动移动。拖到屏幕角落挂在那里，拖到另一边缘缩成半隐藏图标，双击全屏。\n右上角 ×：点按关闭。底栏：上滑关闭（触摸区已加大）。\n底角：拖动调整大小。\n\n2.9.6：应用切换横屏时小窗内也横屏、窗口随之转动；新增开关——正常打开该应用时把窗口移到屏幕右边缘而不是关闭。\n2.9.5：正常打开该应用时窗口自动关闭（可关）。\n⚠️注意：含更新检查，会向作者仓库请求版本号\n同类「悬浮窗口」勿与 MilkyWay 类插件同时启用\n关键词：悬浮窗 窗口 floating window\n\n2.9.6-zh2（逆天魔自用）：新增右上角关闭按钮；修复底栏上滑关不了（触摸区加大到至少150×56、边栏填充加深防应用抢触摸、快速上滑按速度判定）。 〔源：逆天魔自用汉化〕",
    "section": "04 程序坞与多任务",
-   "file": "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main/packages-local/com.johnherry.floatwindow-2.9.6-zh1.json",
-   "sha256": "ee01390269a83bc488036b93990d3a6d3ee2b2acb27c7931d568cf944b2bd5a6",
+   "file": "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main/packages-local/com.johnherry.floatwindow-2.9.6-zh2.json",
+   "sha256": "213101a30189c4d112902807f0cb006b366d3ff4db4f41a65f57912f339269fe",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/com.johnherry.floatwindow.png"
   },
   {
@@ -10700,12 +10700,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.71.0",
+   "version": "0.72.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.71.0：封面选择增加可见性、窗口层级和子视图 z-order 排序，过滤隐藏父视图/过大背景图，避免选到旧封面快照；继续优先播放器当前封面。 〔源：Q〕",
+   "description": "系统级灵动岛歌词 0.72.0：用运行时真实的 kCVPixelBufferIOSurfacePropertiesKey 和 CFDictionaryCreate 构造 IOSurface 属性，修复 CVPixelBuffer 无 IOSurface；封面选择继续按可见层级，日志带图片 hash。 〔源：Q〕",
    "section": "灵动岛",
-   "file": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/packages/my.source.islandlyrics-0.71.0.json",
-   "sha256": "78ed34fb02faad6900b19cb2c10191b2daeebc65f93e3ea1e2e4d82aeefc1c61",
+   "file": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/packages/my.source.islandlyrics-0.72.0.json",
+   "sha256": "f4d962c93a55b620a43d31fa38e5fcfa810a09c57ad1d79294910cb2fd1ab03e",
    "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/my.source.islandlyrics.png"
   },
   {
