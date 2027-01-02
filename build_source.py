@@ -57,6 +57,8 @@ SOURCES = [
  "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
  # 2027-01-02 Ws要求添加：樂樂觀实用源（EdgeMusic/EdgeQuickPanel/NotifShield）
  "https://jinsb-plugins.leguandev.com/repo.json",
+ # 2027-01-02 Ws要求添加：冷冷源（冷冷分屏等7个）
+ "https://lengleng-split-7s3k.thoughtfulapex13.chatgpt.site/repo.json",
 ]
 
 RAW_BASE = "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main"
