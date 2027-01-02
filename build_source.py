@@ -236,6 +236,28 @@ def main():
         print(f"换可用版 {old.get('name')} {old.get('version')}({old.get('_from')},404) -> {new.get('version')}({new.get('_from')}) {pkg_url(new) or '内嵌script'}")
     for p in dropped:
         print(f"剔除坏链接 {p.get('name')} {p.get('version')} {pkg_url(p)}")
+    # sha256 校验：上游偶有文件已更新但 repo.json 里 sha256 未跟上（如007over灵动岛图片5个），
+    # 下载200但校验对不上，jinsb 可能拒绝安装。实测实际文件 sha 并修正记录（403/超时不改）。
+    def actual_sha(u):
+        try:
+            req = urllib.request.Request(u, headers={"User-Agent":"Mozilla/5.0 jinsb-source-all"})
+            with urllib.request.urlopen(req, timeout=25) as r:
+                if r.status != 200:
+                    return None
+                return hashlib.sha256(r.read()).hexdigest()
+        except Exception:
+            return None
+    sha_targets = [p for _, p in best.values() if pkg_url(p) and p.get("sha256")]
+    with ThreadPoolExecutor(max_workers=24) as ex:
+        actual = dict(zip([pkg_url(p) for p in sha_targets],
+                          ex.map(actual_sha, [pkg_url(p) for p in sha_targets])))
+    for p in sha_targets:
+        act = actual.get(pkg_url(p))
+        if act and act != p["sha256"]:
+            print(f"修正sha256 {p.get('name')} {p.get('version')} {p['sha256'][:8]}->{act[:8]}")
+            p["sha256"] = act
+            if isinstance(p.get("file"), str) and "?v=" in p["file"]:
+                p["file"] = re.sub(r"\?v=[0-9a-fA-F]+", f"?v={act[:8]}", p["file"])
     packages = []
     for _, p in best.values():
         # 显示图片：本份没有、或 iconData 过大时，用同 id 其它源的图片补
