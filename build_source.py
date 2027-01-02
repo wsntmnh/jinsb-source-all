@@ -187,9 +187,9 @@ def main():
             best[q["id"]] = ((0,), q); all_cand.setdefault(q["id"], []).append(((0,), q)); carried += 1
     if carried:
         print(f"保留抓取失败源的旧插件 {carried} 个（源：{'、'.join(sorted(failed_names))}）")
-    # 本地汉化包（packages-local/*.json）：上游新版未汉化时我们自己汉化放源里，
-    # 如悬浮窗专业版 2.9.6-zh1。同 id 按版本号竞争：本地汉化版胜过同版英文版，
-    # 上游出更新版本（2.9.7）或更高汉化修订（-zh2）时自动让位，不会挡住更新。
+    # 本地汉化包（packages-local/*.json）：上游新版未汉化时我们自己汉化放源里。
+    # 同 id 按版本号竞争：本地汉化版胜过同版英文版，上游出更新版本时自动让位。
+    # 注意：悬浮窗专业版 Ws 2027-01-02 要求不汉化、恢复英文原版，勿再给它加本地包。
     local_dir = Path(__file__).parent / "packages-local"
     for lf in sorted(local_dir.glob("*.json")) if local_dir.is_dir() else []:
         try:
